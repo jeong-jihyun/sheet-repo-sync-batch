@@ -3,13 +3,25 @@
  * - GET  : 시트 전체 행을 JSON으로 돌려줌
  * - POST : 배치가 보낸 결과(저장소 ID, 해시, 동기화 시각 등)를 시트에 적음
  *
- * 설정: 프로젝트 설정 > 스크립트 속성에 SYNC_TOKEN 추가 (GitHub Secret과 같은 값)
+ * 설정: 편집기에서 setupToken 함수를 한 번 실행 → 로그에 나온 값을 GitHub Secret SHEET_TOKEN에 넣기
  */
 const SHEET_ID = '1Y8cRcvVHOuH5UUxpsonQGS4oXwR7UDyuxW7yO3SBJn8';
 const SHEET_NAME = '시트1';
 
 // 배치가 사용하는 추가 열 (O~R). 없으면 자동으로 제목을 만든다.
 const EXTRA_HEADERS = { 15: 'GitHub 저장소 ID', 16: '동기화 해시', 17: '마지막 동기화', 18: '동기화 결과' };
+
+/** 처음 한 번 실행: 비밀 토큰을 자동으로 만들어 저장하고 실행 로그에 보여 준다. */
+function setupToken() {
+  const props = PropertiesService.getScriptProperties();
+  let token = props.getProperty('SYNC_TOKEN');
+  if (!token) {
+    token = Utilities.getUuid().replace(/-/g, '') + Utilities.getUuid().replace(/-/g, '');
+    props.setProperty('SYNC_TOKEN', token);
+  }
+  sheet_(); // 시트 접근 권한 확인 + O~R열 제목 생성
+  Logger.log('SHEET_TOKEN 값 (GitHub Secret에 붙여 넣기): ' + token);
+}
 
 function checkToken_(token) {
   const saved = PropertiesService.getScriptProperties().getProperty('SYNC_TOKEN');

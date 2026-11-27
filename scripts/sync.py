@@ -13,7 +13,9 @@
 """
 from __future__ import annotations
 
+import csv
 import hashlib
+import io
 import json
 import os
 import sys
@@ -115,6 +117,62 @@ class Sheet:
         status, data, _ = http("POST", self.url, {"token": self.token, "updates": updates})
         if status != 200 or not data.get("ok"):
             raise SystemExit(f"시트 쓰기 실패: {status} {data.get('error') or data}")
+
+
+# ---------------------------------------------------------------- 시트(CSV 읽기) + state.json 기록
+def read_csv_rows(csv_url: str) -> list[dict]:
+    req = urllib.request.Request(csv_url, headers={"User-Agent": "sheet-repo-sync-batch"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        text = r.read().decode("utf-8-sig")
+    if text.lstrip().startswith("<"):
+        raise SystemExit("시트를 CSV로 읽지 못했습니다. 시트 공유가 '링크가 있는 모든 사용자 보기'인지 확인하세요.")
+    rows = list(csv.reader(io.StringIO(text)))
+    return [{"row": i + 2, "values": (r + [""] * 18)[:18]} for i, r in enumerate(rows[1:])]
+
+
+class StateStore:
+    """시트 대신(또는 시트와 함께) 프로젝트 ID 기준으로 기록을 state.json에 남긴다.
+
+    - read(): 시트 행을 읽고, 시트에 비어 있는 저장소 ID·해시를 state.json 값으로 채운다
+    - write(): state.json에 반영하고, 시트 웹앱(Sheet)이 있으면 시트에도 적는다
+    """
+    COLS = {C_ID + 1: "id", C_HASH + 1: "hash", C_TIME + 1: "time", C_RESULT + 1: "result",
+            C_URL + 1: "url", C_NAME + 1: None}
+
+    def __init__(self, path: str, reader, sheet: Sheet | None = None):
+        self.path, self.reader, self.sheet = path, reader, sheet
+        try:
+            with open(path, encoding="utf-8") as f:
+                self.data = json.load(f)
+        except FileNotFoundError:
+            self.data = {}
+        self.row_key: dict[int, str] = {}
+
+    def read(self):
+        rows = self.reader()
+        for r in rows:
+            v, key = r["values"], cell(r["values"], C_PRJ)
+            if not key:
+                continue
+            self.row_key[r["row"]] = key
+            saved = self.data.get(key, {})
+            if not cell(v, C_ID) and saved.get("id"):
+                v[C_ID] = str(saved["id"])
+            if not cell(v, C_HASH) and saved.get("hash"):
+                v[C_HASH] = saved["hash"]
+        return rows
+
+    def write(self, updates: list[dict]):
+        for u in updates:
+            key = self.row_key.get(u["row"])
+            field = self.COLS.get(u["col"])
+            if key and field:
+                self.data.setdefault(key, {})[field] = u["value"]
+        if self.sheet:
+            self.sheet.write(updates)
+        with open(self.path, "w", encoding="utf-8") as f:
+            json.dump(dict(sorted(self.data.items())), f, ensure_ascii=False, indent=1)
+            f.write("\n")
 
 
 # ---------------------------------------------------------------- 규칙
@@ -273,15 +331,26 @@ def write_summary(stats, report, stopped, dry_run):
 
 
 def main():
-    need = ["GH_PAT", "SHEET_WEBAPP_URL", "SHEET_TOKEN"]
-    missing = [k for k in need if not os.environ.get(k)]
-    if missing:
-        raise SystemExit("GitHub Secret이 비어 있습니다: " + ", ".join(missing))
+    if not os.environ.get("GH_PAT"):
+        raise SystemExit("GitHub Secret GH_PAT가 비어 있습니다")
     dry = os.environ.get("DRY_RUN", "false").lower() == "true"
     private = os.environ.get("REPO_PRIVATE", "false").lower() == "true"
+
+    # 시트 웹앱(앱스 스크립트)이 설정돼 있으면 시트 O~R열에도 기록, 없으면 CSV로 읽기만
+    webapp = None
+    if os.environ.get("SHEET_WEBAPP_URL") and os.environ.get("SHEET_TOKEN"):
+        webapp = Sheet(os.environ["SHEET_WEBAPP_URL"], os.environ["SHEET_TOKEN"])
+        reader = webapp.read
+        print("시트 읽기/기록: 앱스 스크립트 웹앱 + state.json")
+    else:
+        sheet_id = os.environ.get("SHEET_ID", "1Y8cRcvVHOuH5UUxpsonQGS4oXwR7UDyuxW7yO3SBJn8")
+        csv_url = f"https://docs.google.com/spreadsheets/d/{sheet_id}/export?format=csv"
+        reader = lambda: read_csv_rows(csv_url)  # noqa: E731
+        print("시트 읽기: CSV(로그인 없음) / 기록: state.json")
+    store = StateStore(os.environ.get("STATE_FILE", "state.json"), reader, webapp)
+
     stats, report, stopped = run(
-        GitHub(os.environ["GH_PAT"]),
-        Sheet(os.environ["SHEET_WEBAPP_URL"], os.environ["SHEET_TOKEN"]),
+        GitHub(os.environ["GH_PAT"]), store,
         os.environ.get("GH_OWNER", "jeong-jihyun"), private, dry)
     write_summary(stats, report, stopped, dry)
     if stats["오류"] and not stopped:

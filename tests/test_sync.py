@@ -159,6 +159,61 @@ class SyncTest(unittest.TestCase):
         self.assertLessEqual(len(d), 350)
 
 
+@mock.patch("sync.time.sleep", lambda s: None)
+class StateStoreTest(unittest.TestCase):
+    def setUp(self):
+        import tempfile
+        self.dir = tempfile.mkdtemp()
+        self.path = os.path.join(self.dir, "state.json")
+
+    def test_first_run_saves_ids_and_second_run_changes_nothing(self):
+        rows = lambda: [row(1, "PRJ-0101", "a", "new-repo"),  # noqa: E731
+                        row(2, "PRJ-0001", "b", "existing")]
+        gh = FakeGitHub([{"id": 55, "name": "existing", "description": "x"}])
+        sync.run(gh, sync.StateStore(self.path, rows), "jeong-jihyun", False, False)
+        import json
+        saved = json.load(open(self.path, encoding="utf-8"))
+        self.assertEqual(saved["PRJ-0101"]["id"], "9001")
+        self.assertEqual(saved["PRJ-0001"]["id"], "55")
+
+        # 다음 날: 시트는 그대로(O열 비어 있음) → state.json 덕분에 다시 만들지 않음
+        stats, _, _ = sync.run(gh, sync.StateStore(self.path, rows), "jeong-jihyun", False, False)
+        self.assertEqual(gh.created, ["new-repo"])
+        self.assertEqual(stats["변경없음"], 2)
+
+    def test_sheet_change_detected_via_state(self):
+        gh = FakeGitHub([])
+        sync.run(gh, sync.StateStore(self.path, lambda: [row(1, "PRJ-0101", "a", "r1", desc="옛")]),
+                 "jeong-jihyun", False, False)
+        stats, _, _ = sync.run(gh, sync.StateStore(self.path, lambda: [row(1, "PRJ-0101", "a", "r1", desc="새")]),
+                               "jeong-jihyun", False, False)
+        self.assertEqual(stats["변경반영"], 1)
+        self.assertIn("새", gh.repos[9001]["description"])
+
+    def test_dry_run_does_not_write_state(self):
+        gh = FakeGitHub([])
+        sync.run(gh, sync.StateStore(self.path, lambda: [row(1, "PRJ-1", "a", "r")]),
+                 "jeong-jihyun", False, True)
+        self.assertFalse(os.path.exists(self.path))
+
+    def test_csv_parsing_handles_multiline_and_short_rows(self):
+        text = "번호,프로젝트 ID,아이템\n1,PRJ-0001,\"두 줄\n설명\"\n2,PRJ-0002\n"
+        fake = mock.MagicMock()
+        fake.__enter__.return_value.read.return_value = text.encode()
+        with mock.patch("sync.urllib.request.urlopen", return_value=fake):
+            rows = sync.read_csv_rows("http://x")
+        self.assertEqual([r["row"] for r in rows], [2, 3])
+        self.assertEqual(rows[0]["values"][2], "두 줄\n설명")
+        self.assertEqual(len(rows[1]["values"]), 18)
+
+    def test_csv_login_page_is_reported(self):
+        fake = mock.MagicMock()
+        fake.__enter__.return_value.read.return_value = b"<html>login</html>"
+        with mock.patch("sync.urllib.request.urlopen", return_value=fake):
+            with self.assertRaises(SystemExit):
+                sync.read_csv_rows("http://x")
+
+
 class RetryTest(unittest.TestCase):
     def test_waits_and_retries_on_secondary_limit(self):
         answers = [(403, {"message": "You have exceeded a secondary rate limit"}, {"Retry-After": "5"}),

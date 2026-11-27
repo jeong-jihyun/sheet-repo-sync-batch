@@ -11,6 +11,9 @@ on:
         options: ["true", "false"]
         default: "true"
 
+permissions:
+  contents: write
+
 concurrency:
   group: sheet-repo-sync
   cancel-in-progress: false
@@ -34,6 +37,16 @@ jobs:
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
           PYTHONUNBUFFERED: "1"
         run: python scripts/sync.py
+      - name: 기록(state.json) 저장
+        if: always() && github.event.inputs.dry_run != 'true'
+        run: |
+          if [ -f state.json ] && [ -n "$(git status --porcelain state.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add state.json
+            git commit -m "동기화 기록 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
+            git pull --rebase && git push
+          fi
       - name: 예약 실행 유지 (60일 비활성 자동 중지 방지)
         if: always()
         env:

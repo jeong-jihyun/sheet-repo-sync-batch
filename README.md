@@ -28,13 +28,18 @@ scripts/sync.py                 동기화 본체 (파이썬 표준 라이브러�
 tests/test_sync.py              가짜 GitHub·시트로 동작 시험
 ```
 
+## 기록 방식
+
+- **기본**: 시트를 CSV로 읽고(로그인 불필요, 시트가 링크 공유 상태여야 함), 저장소 ID·변경 해시는 이 저장소의 `state.json`에 프로젝트 ID별로 저장
+- **시트에도 기록(선택)**: 앱스 스크립트 웹앱을 올리고 Secret 2개를 넣으면 시트 O~R열에도 함께 기록
+
 ## 설정 (GitHub Secrets)
 
-| 이름 | 값 |
-|---|---|
-| `GH_PAT` | GitHub 토큰 (classic, `repo` + `workflow` 권한) |
-| `SHEET_WEBAPP_URL` | 앱스 스크립트 웹앱 주소 (`.../exec`) |
-| `SHEET_TOKEN` | 앱스 스크립트 속성 `SYNC_TOKEN`과 같은 임의 문자열 |
+| 이름 | 값 | 필수 |
+|---|---|---|
+| `GH_PAT` | GitHub 토큰 (classic, `repo` + `workflow` 권한) | 필수 |
+| `SHEET_WEBAPP_URL` | 앱스 스크립트 웹앱 주소 (`.../exec`) | 선택 |
+| `SHEET_TOKEN` | 앱스 스크립트에서 `setupToken` 실행 시 로그에 나오는 값 | 선택 |
 
 ## 실행
 

@@ -31,6 +31,7 @@ KST = timezone(timedelta(hours=9))
 C_PRJ, C_ITEM, C_CAT, C_OWNER, C_NAME, C_CREATED, C_URL = 1, 2, 3, 4, 5, 6, 8
 C_PLATFORM, C_LEVEL, C_COST, C_REVENUE, C_DESC = 9, 10, 11, 12, 13
 C_ID, C_HASH, C_TIME, C_RESULT = 14, 15, 16, 17
+C_DOCS = 18  # state.json 전용: docs 폴더 상태 (needed/done)
 HASH_COLS = [C_ITEM, C_CAT, C_NAME, C_PLATFORM, C_LEVEL, C_COST, C_REVENUE, C_DESC]
 
 GITHUB_API = os.environ.get("GITHUB_API", "https://api.github.com")
@@ -74,6 +75,9 @@ class GitHub:
             status, data, hdr = http(method, GITHUB_API + path, body, self.h)
             msg = str(data.get("message", "")).lower() if isinstance(data, dict) else ""
             limited = status == 429 or (status == 403 and ("rate limit" in msg or "abuse" in msg))
+            if status >= 500 and attempt < 3:  # GitHub 서버 일시 오류(502 등)는 잠깐 뒤 다시 시도
+                self.sleep(5 * (attempt + 1))
+                continue
             if not limited:
                 return status, data
             wait = int(hdr.get("Retry-After") or hdr.get("retry-after") or 60 * (attempt + 1))
@@ -95,6 +99,11 @@ class GitHub:
     def create(self, name: str, description: str, private: bool):
         return self.call("POST", "/user/repos",
                          {"name": name, "description": description, "private": private})
+
+    def put_file(self, owner: str, name: str, path: str, text: str, message: str):
+        import base64
+        return self.call("PUT", f"/repos/{owner}/{urllib.parse.quote(name)}/contents/{path}",
+                         {"message": message, "content": base64.b64encode(text.encode()).decode()})
 
     def update(self, owner: str, current: str, changes: dict):
         return self.call("PATCH", f"/repos/{owner}/{urllib.parse.quote(current)}", changes)
@@ -137,7 +146,7 @@ class StateStore:
     - write(): state.json에 반영하고, 시트 웹앱(Sheet)이 있으면 시트에도 적는다
     """
     COLS = {C_ID + 1: "id", C_HASH + 1: "hash", C_TIME + 1: "time", C_RESULT + 1: "result",
-            C_URL + 1: "url", C_NAME + 1: None}
+            C_URL + 1: "url", C_NAME + 1: None, C_DOCS + 1: "docs"}
 
     def __init__(self, path: str, reader, sheet: Sheet | None = None):
         self.path, self.reader, self.sheet = path, reader, sheet
@@ -158,6 +167,11 @@ class StateStore:
             saved = self.data.get(key, {})
             if not cell(v, C_ID) and saved.get("id"):
                 v[C_ID] = str(saved["id"])
+            v.extend([""] * (C_DOCS + 1 - len(v)))
+            docs = saved.get("docs", "")
+            if not docs and str(saved.get("result", "")).startswith("생성"):
+                docs = "needed"  # 배치가 만든 저장소인데 아직 docs 폴더가 없는 경우
+            v[C_DOCS] = docs
             if not cell(v, C_HASH) and saved.get("hash"):
                 v[C_HASH] = saved["hash"]
         return rows
@@ -202,7 +216,9 @@ def owner_of(values: list, default: str) -> str:
 
 # ---------------------------------------------------------------- 본체
 def run(gh: GitHub, sheet: Sheet, default_owner: str, private: bool, dry_run: bool,
-        flush_every: int = 20, now=None):
+        flush_every: int = 20, now=None, pause_sec: int = 0, max_pauses: int = 0):
+    """pause_sec/max_pauses: 생성 한도에 걸리면 pause_sec초 쉬고 이어서 만들기를 최대 max_pauses번."""
+    pauses = 0
     now = now or (lambda: datetime.now(KST).strftime("%Y-%m-%d %H:%M"))
     status, me = gh.me()
     if status != 200:
@@ -212,13 +228,43 @@ def run(gh: GitHub, sheet: Sheet, default_owner: str, private: bool, dry_run: bo
 
     rows = sheet.read()
     pending: list[dict] = []
-    stats = {"생성": 0, "기존채택": 0, "변경반영": 0, "변경없음": 0, "건너뜀": 0, "오류": 0}
+    stats = {"생성": 0, "기존채택": 0, "변경반영": 0, "변경없음": 0, "건너뜀": 0, "오류": 0, "docs추가": 0}
     report: list[tuple] = []
     seen: dict[str, int] = {}
     stopped = None
 
     def put(row, col, value):
         pending.append({"row": row, "col": col + 1, "value": value})
+
+    def with_pause(call):
+        """GitHub 생성 한도에 걸리면 pause_sec초 쉬고 다시 (최대 max_pauses번)."""
+        nonlocal pauses
+        while True:
+            try:
+                return call()
+            except RateLimited:
+                if pauses >= max_pauses:
+                    raise
+                pauses += 1
+                print(f"  ⏸ GitHub 생성 한도 - {pause_sec // 60}분 쉬었다가 이어서 합니다 "
+                      f"({pauses}/{max_pauses})", flush=True)
+                sheet.write(pending)  # 쉬는 동안 지금까지 결과를 먼저 저장
+                pending.clear()
+                gh.sleep(pause_sec)
+
+    def add_docs(row, owner, repo_name, v):
+        put(row, C_DOCS, "needed")  # 중간에 멈춰도 다음 실행에서 다시 시도되도록 먼저 표시
+        text = (f"# docs\n\n[{cell(v, C_PRJ)}] {cell(v, C_ITEM)}\n\n"
+                f"{cell(v, C_DESC)}\n\n설계 문서·자료를 이 폴더에 넣습니다.\n")
+        st, data = with_pause(lambda: gh.put_file(owner, repo_name, "docs/README.md", text,
+                                                  "docs 폴더 추가"))
+        ok = st in (200, 201) or (st == 422 and "sha" in str(data.get("message", "")))  # 이미 있음
+        put(row, C_DOCS, "done" if ok else "needed")
+        if ok:
+            stats["docs추가"] += 1
+        else:
+            print(f"  docs 추가 실패 {st}: {data.get('message')} - 다음 실행에서 다시", flush=True)
+        time.sleep(1)
 
     def finish(row, result, kind):
         stats[kind] += 1
@@ -257,7 +303,7 @@ def run(gh: GitHub, sheet: Sheet, default_owner: str, private: bool, dry_run: bo
                     if dry_run:
                         repo = {"id": "(DRY)", "html_url": f"https://github.com/{owner}/{name}"}
                     else:
-                        st, repo = gh.create(name, desc, private)
+                        st, repo = with_pause(lambda: gh.create(name, desc, private))
                         if st not in (200, 201):
                             finish(row, f"생성 실패 {st}: {repo.get('message')} {repo.get('errors', '')}", "오류")
                             continue
@@ -270,8 +316,14 @@ def run(gh: GitHub, sheet: Sheet, default_owner: str, private: bool, dry_run: bo
                     put(row, C_HASH, h)
                     put(row, C_CREATED, "생성")
                     put(row, C_URL, repo["html_url"])
+                    if kind == "생성":
+                        add_docs(row, owner, repo["name"], v)
                 finish(row, f"{kind} {repo['html_url']}", kind)
             else:
+                if cell(v, C_DOCS) == "needed" and not dry_run:
+                    st, repo = gh.by_id(rid)
+                    if st == 200:
+                        add_docs(row, repo["owner"]["login"], repo["name"], v)
                 if h == cell(v, C_HASH):
                     stats["변경없음"] += 1
                     continue
@@ -351,7 +403,9 @@ def main():
 
     stats, report, stopped = run(
         GitHub(os.environ["GH_PAT"]), store,
-        os.environ.get("GH_OWNER", "jeong-jihyun"), private, dry)
+        os.environ.get("GH_OWNER", "jeong-jihyun"), private, dry,
+        pause_sec=int(os.environ.get("LIMIT_PAUSE_MIN", "60")) * 60,
+        max_pauses=int(os.environ.get("LIMIT_MAX_PAUSES", "4")))
     write_summary(stats, report, stopped, dry)
     if stats["오류"] and not stopped:
         sys.exit(1)  # 실패한 행이 있으면 Actions에서 빨간불로 알림

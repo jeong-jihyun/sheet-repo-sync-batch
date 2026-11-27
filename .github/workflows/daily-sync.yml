@@ -21,7 +21,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 350   # 생성 한도에 걸리면 60분씩 최대 4번 쉬었다가 이어서 만듦
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

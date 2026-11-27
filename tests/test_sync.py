@@ -20,6 +20,7 @@ class FakeGitHub:
         self.next_id = 9000
         self.created, self.updated = [], []
         self.limit_after = limit_after
+        self.sleep = lambda s: None
 
     def me(self):
         return 200, {"login": "jeong-jihyun"}
@@ -46,6 +47,11 @@ class FakeGitHub:
         self.repos[self.next_id] = {"id": self.next_id, "name": name, "description": desc}
         self.created.append(name)
         return 201, self._out(self.repos[self.next_id])
+
+    def put_file(self, owner, name, path, text, message):
+        self.files = getattr(self, "files", [])
+        self.files.append((name, path))
+        return 201, {}
 
     def update(self, owner, current, changes):
         r = self._find(current)
@@ -140,6 +146,28 @@ class SyncTest(unittest.TestCase):
         self.assertEqual(sh.value(2, sync.C_ID), "9001")  # 앞의 진행은 시트에 남음
         self.assertIsNone(sh.value(6, sync.C_RESULT))     # 뒤 행은 손대지 않음 → 내일 이어서
 
+    def test_rate_limit_pauses_then_finishes_all(self):
+        gh = FakeGitHub([], limit_after=2)
+        waits = []
+
+        def sleep(s):  # 쉬고 나면 한도가 풀린다고 가정
+            waits.append(s)
+            gh.limit_after += 2
+        gh.sleep = sleep
+        sh = FakeSheet([row(i, f"PRJ-{i:04d}", "x", f"repo-{i}") for i in range(1, 6)])
+        stats, _, stopped = sync.run(gh, sh, "jeong-jihyun", False, False,
+                                     now=lambda: "t", pause_sec=3600, max_pauses=4)
+        self.assertEqual(len(gh.created), 5)
+        self.assertEqual(waits, [3600, 3600])
+        self.assertIsNone(stopped)
+        self.assertEqual(sh.value(6, sync.C_ID), "9005")
+
+    def test_server_error_retried(self):
+        answers = [(502, {"message": "Server Error"}, {}), (200, {"id": 1}, {})]
+        with mock.patch("sync.http", side_effect=lambda *a, **k: answers.pop(0)):
+            st, _ = sync.GitHub("t", sleep=lambda s: None).by_name("o", "r")
+        self.assertEqual(st, 200)
+
     def test_dry_run_changes_nothing(self):
         gh, sh = FakeGitHub([]), FakeSheet([row(1, "PRJ-0101", "a", "new-repo")])
         stats, report, _ = self.go(gh, sh, dry=True)
@@ -180,6 +208,27 @@ class StateStoreTest(unittest.TestCase):
         stats, _, _ = sync.run(gh, sync.StateStore(self.path, rows), "jeong-jihyun", False, False)
         self.assertEqual(gh.created, ["new-repo"])
         self.assertEqual(stats["변경없음"], 2)
+
+    def test_docs_added_on_create_and_backfilled_for_earlier_created(self):
+        import json
+        # 예전 실행에서 만든 저장소(결과 '생성 ...', docs 없음)
+        json.dump({"PRJ-0001": {"id": "55", "hash": "x", "result": "생성 https://github.com/jeong-jihyun/old"},
+                   "PRJ-0002": {"id": "56", "hash": "x", "result": "기존채택 https://github.com/jeong-jihyun/adopted"}},
+                  open(self.path, "w", encoding="utf-8"))
+        gh = FakeGitHub([{"id": 55, "name": "old", "description": ""},
+                         {"id": 56, "name": "adopted", "description": ""}])
+        rows = lambda: [row(1, "PRJ-0001", "a", "old"), row(2, "PRJ-0002", "b", "adopted"),  # noqa: E731
+                        row(3, "PRJ-0003", "c", "brand-new")]
+        stats, _, _ = sync.run(gh, sync.StateStore(self.path, rows), "jeong-jihyun", False, False)
+        self.assertEqual(sorted(gh.files), [("brand-new", "docs/README.md"), ("old", "docs/README.md")])
+        saved = json.load(open(self.path, encoding="utf-8"))
+        self.assertEqual(saved["PRJ-0001"]["docs"], "done")
+        self.assertEqual(saved["PRJ-0003"]["docs"], "done")
+        self.assertNotIn("docs", saved["PRJ-0002"])  # 원래 있던 저장소는 손대지 않음
+        # 다음 실행: 다시 만들지 않음
+        gh.files = []
+        sync.run(gh, sync.StateStore(self.path, rows), "jeong-jihyun", False, False)
+        self.assertEqual(gh.files, [])
 
     def test_sheet_change_detected_via_state(self):
         gh = FakeGitHub([])

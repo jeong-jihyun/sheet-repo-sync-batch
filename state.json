@@ -252,8 +252,11 @@
   "result": "기존채택 https://github.com/jeong-jihyun/food-photo-calorie-analyzer"
  },
  "PRJ-0037": {
-  "time": "2026-11-27 21:40",
-  "result": "조회 실패 502: Server Error"
+  "time": "2026-11-27 22:45",
+  "result": "기존채택 https://github.com/jeong-jihyun/ai-diary-reflection-app",
+  "id": "1471798571",
+  "hash": "68a76c7a3324c91c",
+  "url": "https://github.com/jeong-jihyun/ai-diary-reflection-app"
  },
  "PRJ-0038": {
   "id": "1471806578",
@@ -708,1051 +711,2484 @@
   "hash": "f0d5c0d66da298a1",
   "url": "https://github.com/jeong-jihyun/recipe-ebook-store",
   "time": "2026-11-27 21:40",
-  "result": "생성 https://github.com/jeong-jihyun/recipe-ebook-store"
+  "result": "생성 https://github.com/jeong-jihyun/recipe-ebook-store",
+  "docs": "done"
  },
  "PRJ-0103": {
   "id": "1474419995",
   "hash": "0a1f1e422764b2bf",
   "url": "https://github.com/jeong-jihyun/3d-model-marketplace-seller",
   "time": "2026-11-27 21:40",
-  "result": "생성 https://github.com/jeong-jihyun/3d-model-marketplace-seller"
+  "result": "생성 https://github.com/jeong-jihyun/3d-model-marketplace-seller",
+  "docs": "done"
  },
  "PRJ-0104": {
   "id": "1474420085",
   "hash": "43b012fdba7b37af",
   "url": "https://github.com/jeong-jihyun/ar-filter-monetization",
   "time": "2026-11-27 21:41",
-  "result": "생성 https://github.com/jeong-jihyun/ar-filter-monetization"
+  "result": "생성 https://github.com/jeong-jihyun/ar-filter-monetization",
+  "docs": "done"
  },
  "PRJ-0105": {
   "id": "1474420159",
   "hash": "7e2f0bd6930dc43d",
   "url": "https://github.com/jeong-jihyun/minigame-asset-pack",
   "time": "2026-11-27 21:41",
-  "result": "생성 https://github.com/jeong-jihyun/minigame-asset-pack"
+  "result": "생성 https://github.com/jeong-jihyun/minigame-asset-pack",
+  "docs": "done"
  },
  "PRJ-0106": {
   "id": "1474420239",
   "hash": "dd9f985a6cd3deaf",
   "url": "https://github.com/jeong-jihyun/prompt-package-store",
   "time": "2026-11-27 21:41",
-  "result": "생성 https://github.com/jeong-jihyun/prompt-package-store"
+  "result": "생성 https://github.com/jeong-jihyun/prompt-package-store",
+  "docs": "done"
  },
  "PRJ-0107": {
   "id": "1474420376",
   "hash": "662e52ebf8d1adb5",
   "url": "https://github.com/jeong-jihyun/meditation-asmr-audio-store",
   "time": "2026-11-27 21:41",
-  "result": "생성 https://github.com/jeong-jihyun/meditation-asmr-audio-store"
+  "result": "생성 https://github.com/jeong-jihyun/meditation-asmr-audio-store",
+  "docs": "done"
  },
  "PRJ-0108": {
   "id": "1474420483",
   "hash": "62372755a75d7abd",
   "url": "https://github.com/jeong-jihyun/adult-elearning-content",
   "time": "2026-11-27 21:41",
-  "result": "생성 https://github.com/jeong-jihyun/adult-elearning-content"
+  "result": "생성 https://github.com/jeong-jihyun/adult-elearning-content",
+  "docs": "done"
  },
  "PRJ-0109": {
   "id": "1474420579",
   "hash": "efc50c971ee7363a",
   "url": "https://github.com/jeong-jihyun/early-childhood-learning-app",
   "time": "2026-11-27 21:41",
-  "result": "생성 https://github.com/jeong-jihyun/early-childhood-learning-app"
+  "result": "생성 https://github.com/jeong-jihyun/early-childhood-learning-app",
+  "docs": "done"
  },
  "PRJ-0110": {
   "id": "1474420665",
   "hash": "f6ed2d3f28ff0721",
   "url": "https://github.com/jeong-jihyun/miricanvas-template-shop",
   "time": "2026-11-27 21:41",
-  "result": "생성 https://github.com/jeong-jihyun/miricanvas-template-shop"
+  "result": "생성 https://github.com/jeong-jihyun/miricanvas-template-shop",
+  "docs": "done"
  },
  "PRJ-0111": {
   "id": "1474420762",
   "hash": "ae6a9685fdd4ed62",
   "url": "https://github.com/jeong-jihyun/vscode-extension-sales",
   "time": "2026-11-27 21:41",
-  "result": "생성 https://github.com/jeong-jihyun/vscode-extension-sales"
+  "result": "생성 https://github.com/jeong-jihyun/vscode-extension-sales",
+  "docs": "done"
  },
  "PRJ-0112": {
   "id": "1474420833",
   "hash": "584419fdbc5c63d1",
   "url": "https://github.com/jeong-jihyun/figma-plugin-sales",
   "time": "2026-11-27 21:41",
-  "result": "생성 https://github.com/jeong-jihyun/figma-plugin-sales"
+  "result": "생성 https://github.com/jeong-jihyun/figma-plugin-sales",
+  "docs": "done"
  },
  "PRJ-0113": {
   "id": "1474420925",
   "hash": "2bc46264948ec7a6",
   "url": "https://github.com/jeong-jihyun/slack-bot-app-sales",
   "time": "2026-11-27 21:41",
-  "result": "생성 https://github.com/jeong-jihyun/slack-bot-app-sales"
+  "result": "생성 https://github.com/jeong-jihyun/slack-bot-app-sales",
+  "docs": "done"
  },
  "PRJ-0114": {
   "id": "1474421011",
   "hash": "fa19ecac4938c68f",
   "url": "https://github.com/jeong-jihyun/shopify-app-sales",
   "time": "2026-11-27 21:41",
-  "result": "생성 https://github.com/jeong-jihyun/shopify-app-sales"
+  "result": "생성 https://github.com/jeong-jihyun/shopify-app-sales",
+  "docs": "done"
  },
  "PRJ-0115": {
   "id": "1474421091",
   "hash": "2c236c59fb8b90dc",
   "url": "https://github.com/jeong-jihyun/wordpress-plugin-sales",
   "time": "2026-11-27 21:41",
-  "result": "생성 https://github.com/jeong-jihyun/wordpress-plugin-sales"
+  "result": "생성 https://github.com/jeong-jihyun/wordpress-plugin-sales",
+  "docs": "done"
  },
  "PRJ-0116": {
   "id": "1474421194",
   "hash": "55863e9d1960fdae",
   "url": "https://github.com/jeong-jihyun/pdf-to-data-saas",
   "time": "2026-11-27 21:42",
-  "result": "생성 https://github.com/jeong-jihyun/pdf-to-data-saas"
+  "result": "생성 https://github.com/jeong-jihyun/pdf-to-data-saas",
+  "docs": "done"
  },
  "PRJ-0117": {
   "id": "1474421296",
   "hash": "c2d9a665a1095d95",
   "url": "https://github.com/jeong-jihyun/ai-meeting-notes-saas",
   "time": "2026-11-27 21:42",
-  "result": "생성 https://github.com/jeong-jihyun/ai-meeting-notes-saas"
+  "result": "생성 https://github.com/jeong-jihyun/ai-meeting-notes-saas",
+  "docs": "done"
  },
  "PRJ-0118": {
   "id": "1474421390",
   "hash": "53f7b583e5a39c26",
   "url": "https://github.com/jeong-jihyun/qr-code-analytics-saas",
   "time": "2026-11-27 21:42",
-  "result": "생성 https://github.com/jeong-jihyun/qr-code-analytics-saas"
+  "result": "생성 https://github.com/jeong-jihyun/qr-code-analytics-saas",
+  "docs": "done"
  },
  "PRJ-0119": {
   "id": "1474421501",
   "hash": "c9907b94af65f5e4",
   "url": "https://github.com/jeong-jihyun/esign-saas",
   "time": "2026-11-27 21:42",
-  "result": "생성 https://github.com/jeong-jihyun/esign-saas"
+  "result": "생성 https://github.com/jeong-jihyun/esign-saas",
+  "docs": "done"
  },
  "PRJ-0120": {
   "id": "1474421589",
   "hash": "a2ef285ece32ed40",
   "url": "https://github.com/jeong-jihyun/subscription-billing-manager-saas",
   "time": "2026-11-27 21:42",
-  "result": "생성 https://github.com/jeong-jihyun/subscription-billing-manager-saas"
+  "result": "생성 https://github.com/jeong-jihyun/subscription-billing-manager-saas",
+  "docs": "done"
  },
  "PRJ-0121": {
   "id": "1474421670",
   "hash": "d7a36a2b81f730e7",
   "url": "https://github.com/jeong-jihyun/license-plate-recognition-api",
   "time": "2026-11-27 21:42",
-  "result": "생성 https://github.com/jeong-jihyun/license-plate-recognition-api"
+  "result": "생성 https://github.com/jeong-jihyun/license-plate-recognition-api",
+  "docs": "done"
  },
  "PRJ-0122": {
   "id": "1474421747",
   "hash": "4f651181b3eed841",
   "url": "https://github.com/jeong-jihyun/multichannel-cs-automation-saas",
   "time": "2026-11-27 21:42",
-  "result": "생성 https://github.com/jeong-jihyun/multichannel-cs-automation-saas"
+  "result": "생성 https://github.com/jeong-jihyun/multichannel-cs-automation-saas",
+  "docs": "done"
  },
  "PRJ-0123": {
   "id": "1474421826",
   "hash": "e0977d14a9669ef0",
   "url": "https://github.com/jeong-jihyun/smb-finance-automation-saas",
   "time": "2026-11-27 21:42",
-  "result": "생성 https://github.com/jeong-jihyun/smb-finance-automation-saas"
+  "result": "생성 https://github.com/jeong-jihyun/smb-finance-automation-saas",
+  "docs": "done"
  },
  "PRJ-0124": {
   "id": "1474421907",
   "hash": "da4850c7cfaea1bc",
   "url": "https://github.com/jeong-jihyun/academy-management-saas",
   "time": "2026-11-27 21:42",
-  "result": "생성 https://github.com/jeong-jihyun/academy-management-saas"
+  "result": "생성 https://github.com/jeong-jihyun/academy-management-saas",
+  "docs": "done"
  },
  "PRJ-0125": {
   "id": "1474422010",
   "hash": "54633a4d90778f1a",
   "url": "https://github.com/jeong-jihyun/realestate-listing-alert-bot",
   "time": "2026-11-27 21:42",
-  "result": "생성 https://github.com/jeong-jihyun/realestate-listing-alert-bot"
+  "result": "생성 https://github.com/jeong-jihyun/realestate-listing-alert-bot",
+  "docs": "done"
  },
  "PRJ-0126": {
   "id": "1474422092",
   "hash": "654642c492a61cc9",
   "url": "https://github.com/jeong-jihyun/overseas-travel-affiliate-blog",
   "time": "2026-11-27 21:42",
-  "result": "생성 https://github.com/jeong-jihyun/overseas-travel-affiliate-blog"
+  "result": "생성 https://github.com/jeong-jihyun/overseas-travel-affiliate-blog",
+  "docs": "done"
  },
  "PRJ-0127": {
   "id": "1474422181",
   "hash": "7808ce4ca1791875",
   "url": "https://github.com/jeong-jihyun/app-review-affiliate-site",
   "time": "2026-11-27 21:43",
-  "result": "생성 https://github.com/jeong-jihyun/app-review-affiliate-site"
+  "result": "생성 https://github.com/jeong-jihyun/app-review-affiliate-site",
+  "docs": "done"
  },
  "PRJ-0128": {
   "id": "1474422267",
   "hash": "e94e2baa8225af6f",
   "url": "https://github.com/jeong-jihyun/b2b-saas-affiliate-marketing",
   "time": "2026-11-27 21:43",
-  "result": "생성 https://github.com/jeong-jihyun/b2b-saas-affiliate-marketing"
+  "result": "생성 https://github.com/jeong-jihyun/b2b-saas-affiliate-marketing",
+  "docs": "done"
  },
  "PRJ-0129": {
   "id": "1474422347",
   "hash": "ec0110107053faf5",
   "url": "https://github.com/jeong-jihyun/insurance-comparison-affiliate",
   "time": "2026-11-27 21:43",
-  "result": "생성 https://github.com/jeong-jihyun/insurance-comparison-affiliate"
+  "result": "생성 https://github.com/jeong-jihyun/insurance-comparison-affiliate",
+  "docs": "done"
  },
  "PRJ-0130": {
   "id": "1474422421",
   "hash": "dbf44b496095e5b8",
   "url": "https://github.com/jeong-jihyun/financial-product-comparison-affiliate",
   "time": "2026-11-27 21:43",
-  "result": "생성 https://github.com/jeong-jihyun/financial-product-comparison-affiliate"
+  "result": "생성 https://github.com/jeong-jihyun/financial-product-comparison-affiliate",
+  "docs": "done"
  },
  "PRJ-0131": {
   "id": "1474422498",
   "hash": "43a1c1fa0ec7fde9",
   "url": "https://github.com/jeong-jihyun/course-platform-affiliate",
   "time": "2026-11-27 21:43",
-  "result": "생성 https://github.com/jeong-jihyun/course-platform-affiliate"
+  "result": "생성 https://github.com/jeong-jihyun/course-platform-affiliate",
+  "docs": "done"
  },
  "PRJ-0132": {
   "id": "1474422572",
   "hash": "d044ebbe633bab5b",
   "url": "https://github.com/jeong-jihyun/game-item-affiliate",
   "time": "2026-11-27 21:43",
-  "result": "생성 https://github.com/jeong-jihyun/game-item-affiliate"
+  "result": "생성 https://github.com/jeong-jihyun/game-item-affiliate",
+  "docs": "done"
  },
  "PRJ-0133": {
   "id": "1474422639",
   "hash": "112dadd22c73174c",
   "url": "https://github.com/jeong-jihyun/kakao-channel-marketing-automation",
   "time": "2026-11-27 21:43",
-  "result": "생성 https://github.com/jeong-jihyun/kakao-channel-marketing-automation"
+  "result": "생성 https://github.com/jeong-jihyun/kakao-channel-marketing-automation",
+  "docs": "done"
  },
  "PRJ-0134": {
   "id": "1474422721",
   "hash": "1465f5084fa67d92",
   "url": "https://github.com/jeong-jihyun/linktree-monetization-page",
   "time": "2026-11-27 21:43",
-  "result": "생성 https://github.com/jeong-jihyun/linktree-monetization-page"
+  "result": "생성 https://github.com/jeong-jihyun/linktree-monetization-page",
+  "docs": "done"
  },
  "PRJ-0135": {
   "id": "1474422819",
   "hash": "16326a84434503de",
   "url": "https://github.com/jeong-jihyun/webtoon-ip-affiliate",
   "time": "2026-11-27 21:43",
-  "result": "생성 https://github.com/jeong-jihyun/webtoon-ip-affiliate"
+  "result": "생성 https://github.com/jeong-jihyun/webtoon-ip-affiliate",
+  "docs": "done"
  },
  "PRJ-0136": {
   "id": "1474422916",
   "hash": "36660ac771b4c5d8",
   "url": "https://github.com/jeong-jihyun/quote-comparison-lead-site",
   "time": "2026-11-27 21:43",
-  "result": "생성 https://github.com/jeong-jihyun/quote-comparison-lead-site"
+  "result": "생성 https://github.com/jeong-jihyun/quote-comparison-lead-site",
+  "docs": "done"
  },
  "PRJ-0137": {
   "id": "1474423005",
   "hash": "b178798ffb6dcf2b",
   "url": "https://github.com/jeong-jihyun/podcast-sponsorship",
   "time": "2026-11-27 21:43",
-  "result": "생성 https://github.com/jeong-jihyun/podcast-sponsorship"
+  "result": "생성 https://github.com/jeong-jihyun/podcast-sponsorship",
+  "docs": "done"
  },
  "PRJ-0138": {
   "id": "1474423092",
   "hash": "c5d607a9ae4bc625",
   "url": "https://github.com/jeong-jihyun/book-review-youtube-channel",
   "time": "2026-11-27 21:43",
-  "result": "생성 https://github.com/jeong-jihyun/book-review-youtube-channel"
+  "result": "생성 https://github.com/jeong-jihyun/book-review-youtube-channel",
+  "docs": "done"
  },
  "PRJ-0139": {
   "id": "1474423180",
   "hash": "5d021e61c4ce652e",
   "url": "https://github.com/jeong-jihyun/beauty-health-review-channel",
   "time": "2026-11-27 21:44",
-  "result": "생성 https://github.com/jeong-jihyun/beauty-health-review-channel"
+  "result": "생성 https://github.com/jeong-jihyun/beauty-health-review-channel",
+  "docs": "done"
  },
  "PRJ-0140": {
   "id": "1474423251",
   "hash": "0e95a5167b33bf78",
   "url": "https://github.com/jeong-jihyun/overseas-shopping-guide-channel",
   "time": "2026-11-27 21:44",
-  "result": "생성 https://github.com/jeong-jihyun/overseas-shopping-guide-channel"
+  "result": "생성 https://github.com/jeong-jihyun/overseas-shopping-guide-channel",
+  "docs": "done"
  },
  "PRJ-0141": {
   "id": "1474423342",
   "hash": "857231891a25addd",
   "url": "https://github.com/jeong-jihyun/ai-fashion-coordinator",
   "time": "2026-11-27 21:44",
-  "result": "생성 https://github.com/jeong-jihyun/ai-fashion-coordinator"
+  "result": "생성 https://github.com/jeong-jihyun/ai-fashion-coordinator",
+  "docs": "done"
  },
  "PRJ-0142": {
   "id": "1474423430",
   "hash": "c20bfc537bf10f7a",
   "url": "https://github.com/jeong-jihyun/ai-interior-simulation-saas",
   "time": "2026-11-27 21:44",
-  "result": "생성 https://github.com/jeong-jihyun/ai-interior-simulation-saas"
+  "result": "생성 https://github.com/jeong-jihyun/ai-interior-simulation-saas",
+  "docs": "done"
  },
  "PRJ-0143": {
   "id": "1474423530",
   "hash": "dcd265648328f6ae",
   "url": "https://github.com/jeong-jihyun/ai-music-composition-service",
   "time": "2026-11-27 21:44",
-  "result": "생성 https://github.com/jeong-jihyun/ai-music-composition-service"
+  "result": "생성 https://github.com/jeong-jihyun/ai-music-composition-service",
+  "docs": "done"
  },
  "PRJ-0144": {
   "id": "1474423603",
   "hash": "464052ba5912198f",
   "url": "https://github.com/jeong-jihyun/ai-personal-training-plan-saas",
   "time": "2026-11-27 21:44",
-  "result": "생성 https://github.com/jeong-jihyun/ai-personal-training-plan-saas"
+  "result": "생성 https://github.com/jeong-jihyun/ai-personal-training-plan-saas",
+  "docs": "done"
  },
  "PRJ-0145": {
   "id": "1474423672",
   "hash": "145fac5105c274f3",
   "url": "https://github.com/jeong-jihyun/ai-interview-coach",
   "time": "2026-11-27 21:44",
-  "result": "생성 https://github.com/jeong-jihyun/ai-interview-coach"
+  "result": "생성 https://github.com/jeong-jihyun/ai-interview-coach",
+  "docs": "done"
  },
  "PRJ-0146": {
   "id": "1474423751",
   "hash": "c99514c640ae9fcd",
   "url": "https://github.com/jeong-jihyun/ai-realestate-price-report",
   "time": "2026-11-27 21:44",
-  "result": "생성 https://github.com/jeong-jihyun/ai-realestate-price-report"
+  "result": "생성 https://github.com/jeong-jihyun/ai-realestate-price-report",
+  "docs": "done"
  },
  "PRJ-0147": {
   "id": "1474423827",
   "hash": "d922931dd633d82e",
   "url": "https://github.com/jeong-jihyun/ai-legal-qna-bot",
   "time": "2026-11-27 21:44",
-  "result": "생성 https://github.com/jeong-jihyun/ai-legal-qna-bot"
+  "result": "생성 https://github.com/jeong-jihyun/ai-legal-qna-bot",
+  "docs": "done"
  },
  "PRJ-0148": {
   "id": "1474423913",
   "hash": "36c6c2ff039519f3",
   "url": "https://github.com/jeong-jihyun/ai-meal-plan-service",
   "time": "2026-11-27 21:44",
-  "result": "생성 https://github.com/jeong-jihyun/ai-meal-plan-service"
+  "result": "생성 https://github.com/jeong-jihyun/ai-meal-plan-service",
+  "docs": "done"
  },
  "PRJ-0149": {
   "id": "1474424014",
   "hash": "770aa505f9e3547f",
   "url": "https://github.com/jeong-jihyun/ai-customer-insight-saas",
   "time": "2026-11-27 21:44",
-  "result": "생성 https://github.com/jeong-jihyun/ai-customer-insight-saas"
+  "result": "생성 https://github.com/jeong-jihyun/ai-customer-insight-saas",
+  "docs": "done"
  },
  "PRJ-0150": {
   "id": "1474424114",
   "hash": "9cb24cb70190aeab",
   "url": "https://github.com/jeong-jihyun/ai-auto-webtoon-generator",
   "time": "2026-11-27 21:44",
-  "result": "생성 https://github.com/jeong-jihyun/ai-auto-webtoon-generator"
+  "result": "생성 https://github.com/jeong-jihyun/ai-auto-webtoon-generator",
+  "docs": "done"
  },
  "PRJ-0151": {
   "id": "1474424191",
   "hash": "d1ab6bf4c7939ad9",
   "url": "https://github.com/jeong-jihyun/ai-voice-clone-narration",
   "time": "2026-11-27 21:45",
-  "result": "생성 https://github.com/jeong-jihyun/ai-voice-clone-narration"
+  "result": "생성 https://github.com/jeong-jihyun/ai-voice-clone-narration",
+  "docs": "done"
  },
  "PRJ-0152": {
   "id": "1474424294",
   "hash": "7de066bd2a9f894b",
   "url": "https://github.com/jeong-jihyun/ai-proposal-writer-saas",
   "time": "2026-11-27 21:45",
-  "result": "생성 https://github.com/jeong-jihyun/ai-proposal-writer-saas"
+  "result": "생성 https://github.com/jeong-jihyun/ai-proposal-writer-saas",
+  "docs": "done"
  },
  "PRJ-0153": {
   "id": "1474424386",
   "hash": "0882ab7c067f913d",
   "url": "https://github.com/jeong-jihyun/ai-patent-paper-summarizer",
   "time": "2026-11-27 21:45",
-  "result": "생성 https://github.com/jeong-jihyun/ai-patent-paper-summarizer"
+  "result": "생성 https://github.com/jeong-jihyun/ai-patent-paper-summarizer",
+  "docs": "done"
  },
  "PRJ-0154": {
   "id": "1474424467",
   "hash": "cd82021ffad9ca14",
   "url": "https://github.com/jeong-jihyun/ai-youtube-script-automation",
   "time": "2026-11-27 21:45",
-  "result": "생성 https://github.com/jeong-jihyun/ai-youtube-script-automation"
+  "result": "생성 https://github.com/jeong-jihyun/ai-youtube-script-automation",
+  "docs": "done"
  },
  "PRJ-0155": {
   "id": "1474424546",
   "hash": "55fddcf804b70b06",
   "url": "https://github.com/jeong-jihyun/ai-webnovel-writing-assistant",
   "time": "2026-11-27 21:45",
-  "result": "생성 https://github.com/jeong-jihyun/ai-webnovel-writing-assistant"
+  "result": "생성 https://github.com/jeong-jihyun/ai-webnovel-writing-assistant",
+  "docs": "done"
  },
  "PRJ-0156": {
   "id": "1474424630",
   "hash": "4becd6f41d91ec84",
   "url": "https://github.com/jeong-jihyun/pod-handmade-goods-store",
   "time": "2026-11-27 21:45",
-  "result": "생성 https://github.com/jeong-jihyun/pod-handmade-goods-store"
+  "result": "생성 https://github.com/jeong-jihyun/pod-handmade-goods-store",
+  "docs": "done"
  },
  "PRJ-0157": {
   "id": "1474424727",
   "hash": "5f1d37a1779e2491",
   "url": "https://github.com/jeong-jihyun/subscription-box-automation",
   "time": "2026-11-27 21:45",
-  "result": "생성 https://github.com/jeong-jihyun/subscription-box-automation"
+  "result": "생성 https://github.com/jeong-jihyun/subscription-box-automation",
+  "docs": "done"
  },
  "PRJ-0158": {
   "id": "1474424810",
   "hash": "11665e92eecadcdb",
   "url": "https://github.com/jeong-jihyun/vintage-resale-store-automation",
   "time": "2026-11-27 21:45",
-  "result": "생성 https://github.com/jeong-jihyun/vintage-resale-store-automation"
+  "result": "생성 https://github.com/jeong-jihyun/vintage-resale-store-automation",
+  "docs": "done"
  },
  "PRJ-0159": {
   "id": "1474424883",
   "hash": "a8e95054f14f4c4d",
   "url": "https://github.com/jeong-jihyun/pet-supplies-dropshipping",
   "time": "2026-11-27 21:45",
-  "result": "생성 https://github.com/jeong-jihyun/pet-supplies-dropshipping"
+  "result": "생성 https://github.com/jeong-jihyun/pet-supplies-dropshipping",
+  "docs": "done"
  },
  "PRJ-0160": {
   "id": "1474424957",
   "hash": "f77eccfdbf6bf165",
   "url": "https://github.com/jeong-jihyun/eco-product-dropshipping",
   "time": "2026-11-27 21:45",
-  "result": "생성 https://github.com/jeong-jihyun/eco-product-dropshipping"
+  "result": "생성 https://github.com/jeong-jihyun/eco-product-dropshipping",
+  "docs": "done"
  },
  "PRJ-0161": {
   "id": "1474425038",
   "hash": "dc36acbbb9e786f5",
   "url": "https://github.com/jeong-jihyun/private-brand-oem-production",
   "time": "2026-11-27 21:45",
-  "result": "생성 https://github.com/jeong-jihyun/private-brand-oem-production"
+  "result": "생성 https://github.com/jeong-jihyun/private-brand-oem-production",
+  "docs": "done"
  },
  "PRJ-0162": {
   "id": "1474425125",
   "hash": "b055416f64d794f4",
   "url": "https://github.com/jeong-jihyun/smartstore-ad-automation",
   "time": "2026-11-27 21:45",
-  "result": "생성 https://github.com/jeong-jihyun/smartstore-ad-automation"
+  "result": "생성 https://github.com/jeong-jihyun/smartstore-ad-automation",
+  "docs": "done"
  },
  "PRJ-0163": {
   "id": "1474425218",
   "hash": "9c22254ce2b221a9",
   "url": "https://github.com/jeong-jihyun/amazon-private-label-fba",
   "time": "2026-11-27 21:46",
-  "result": "생성 https://github.com/jeong-jihyun/amazon-private-label-fba"
+  "result": "생성 https://github.com/jeong-jihyun/amazon-private-label-fba",
+  "docs": "done"
  },
  "PRJ-0164": {
   "id": "1474425299",
   "hash": "446052f4a87abf8e",
   "url": "https://github.com/jeong-jihyun/etsy-digital-store-automation",
   "time": "2026-11-27 21:46",
-  "result": "생성 https://github.com/jeong-jihyun/etsy-digital-store-automation"
+  "result": "생성 https://github.com/jeong-jihyun/etsy-digital-store-automation",
+  "docs": "done"
  },
  "PRJ-0165": {
   "id": "1474425375",
   "hash": "23a4a539f991ab3d",
   "url": "https://github.com/jeong-jihyun/used-book-resale-automation",
   "time": "2026-11-27 21:46",
-  "result": "생성 https://github.com/jeong-jihyun/used-book-resale-automation"
+  "result": "생성 https://github.com/jeong-jihyun/used-book-resale-automation",
+  "docs": "done"
  },
  "PRJ-0166": {
   "id": "1474425468",
   "hash": "26ba9c909a9896a1",
   "url": "https://github.com/jeong-jihyun/dividend-etf-drip-automation",
   "time": "2026-11-27 21:46",
-  "result": "생성 https://github.com/jeong-jihyun/dividend-etf-drip-automation"
+  "result": "생성 https://github.com/jeong-jihyun/dividend-etf-drip-automation",
+  "docs": "done"
  },
  "PRJ-0167": {
   "id": "1474425555",
   "hash": "9ddb204f2af8329c",
   "url": "https://github.com/jeong-jihyun/reits-diversified-auto-invest",
   "time": "2026-11-27 21:46",
-  "result": "생성 https://github.com/jeong-jihyun/reits-diversified-auto-invest"
+  "result": "생성 https://github.com/jeong-jihyun/reits-diversified-auto-invest",
+  "docs": "done"
  },
  "PRJ-0168": {
   "id": "1474425649",
   "hash": "5b96130485148c56",
   "url": "https://github.com/jeong-jihyun/quant-factor-portfolio",
   "time": "2026-11-27 21:46",
-  "result": "생성 https://github.com/jeong-jihyun/quant-factor-portfolio"
+  "result": "생성 https://github.com/jeong-jihyun/quant-factor-portfolio",
+  "docs": "done"
  },
  "PRJ-0169": {
   "id": "1474425738",
   "hash": "9032350e199af93f",
   "url": "https://github.com/jeong-jihyun/crypto-market-making-bot",
   "time": "2026-11-27 21:46",
-  "result": "생성 https://github.com/jeong-jihyun/crypto-market-making-bot"
+  "result": "생성 https://github.com/jeong-jihyun/crypto-market-making-bot",
+  "docs": "done"
  },
  "PRJ-0170": {
   "id": "1474425829",
   "hash": "1f42a8423009f2e3",
   "url": "https://github.com/jeong-jihyun/micro-loan-auto-diversify",
   "time": "2026-11-27 21:46",
-  "result": "생성 https://github.com/jeong-jihyun/micro-loan-auto-diversify"
+  "result": "생성 https://github.com/jeong-jihyun/micro-loan-auto-diversify",
+  "docs": "done"
  },
  "PRJ-0171": {
   "id": "1474425910",
   "hash": "3dfeb051275d6b0f",
   "url": "https://github.com/jeong-jihyun/options-auto-selling-strategy",
   "time": "2026-11-27 21:46",
-  "result": "생성 https://github.com/jeong-jihyun/options-auto-selling-strategy"
+  "result": "생성 https://github.com/jeong-jihyun/options-auto-selling-strategy",
+  "docs": "done"
  },
  "PRJ-0172": {
   "id": "1474426020",
   "hash": "dfeb75ebcb81e90f",
   "url": "https://github.com/jeong-jihyun/us-bond-etf-auto-accumulate",
   "time": "2026-11-27 21:46",
-  "result": "생성 https://github.com/jeong-jihyun/us-bond-etf-auto-accumulate"
+  "result": "생성 https://github.com/jeong-jihyun/us-bond-etf-auto-accumulate",
+  "docs": "done"
  },
  "PRJ-0173": {
   "id": "1474426113",
   "hash": "79407981edc0bb05",
   "url": "https://github.com/jeong-jihyun/staking-auto-compound",
   "time": "2026-11-27 21:46",
-  "result": "생성 https://github.com/jeong-jihyun/staking-auto-compound"
+  "result": "생성 https://github.com/jeong-jihyun/staking-auto-compound",
+  "docs": "done"
  },
  "PRJ-0174": {
   "id": "1474426186",
   "hash": "292450af32701953",
   "url": "https://github.com/jeong-jihyun/usd-auto-accumulate-fx-gain",
   "time": "2026-11-27 21:47",
-  "result": "생성 https://github.com/jeong-jihyun/usd-auto-accumulate-fx-gain"
+  "result": "생성 https://github.com/jeong-jihyun/usd-auto-accumulate-fx-gain",
+  "docs": "done"
  },
  "PRJ-0175": {
   "id": "1474426259",
   "hash": "4193a981810b94d3",
   "url": "https://github.com/jeong-jihyun/mini-hedgefund-automation",
   "time": "2026-11-27 21:47",
-  "result": "생성 https://github.com/jeong-jihyun/mini-hedgefund-automation"
+  "result": "생성 https://github.com/jeong-jihyun/mini-hedgefund-automation",
+  "docs": "done"
  },
  "PRJ-0176": {
   "id": "1474426352",
   "hash": "92615a541dfb32b1",
   "url": "https://github.com/jeong-jihyun/online-mastermind-group",
   "time": "2026-11-27 21:47",
-  "result": "생성 https://github.com/jeong-jihyun/online-mastermind-group"
+  "result": "생성 https://github.com/jeong-jihyun/online-mastermind-group",
+  "docs": "done"
  },
  "PRJ-0177": {
   "id": "1474426447",
   "hash": "9c30b919b7e8cfe5",
   "url": "https://github.com/jeong-jihyun/niche-forum-site",
   "time": "2026-11-27 21:47",
-  "result": "생성 https://github.com/jeong-jihyun/niche-forum-site"
+  "result": "생성 https://github.com/jeong-jihyun/niche-forum-site",
+  "docs": "done"
  },
  "PRJ-0178": {
   "id": "1474426520",
   "hash": "c18d5294d156aae5",
   "url": "https://github.com/jeong-jihyun/online-book-club-subscription",
   "time": "2026-11-27 21:47",
-  "result": "생성 https://github.com/jeong-jihyun/online-book-club-subscription"
+  "result": "생성 https://github.com/jeong-jihyun/online-book-club-subscription",
+  "docs": "done"
  },
  "PRJ-0179": {
   "id": "1474426602",
   "hash": "6cf7c8f1432a9aae",
   "url": "https://github.com/jeong-jihyun/nft-holder-community",
   "time": "2026-11-27 21:47",
-  "result": "생성 https://github.com/jeong-jihyun/nft-holder-community"
+  "result": "생성 https://github.com/jeong-jihyun/nft-holder-community",
+  "docs": "done"
  },
  "PRJ-0180": {
   "id": "1474426674",
   "hash": "f8f03817cb7bc6e6",
   "url": "https://github.com/jeong-jihyun/expert-qna-platform",
   "time": "2026-11-27 21:47",
-  "result": "생성 https://github.com/jeong-jihyun/expert-qna-platform"
+  "result": "생성 https://github.com/jeong-jihyun/expert-qna-platform",
+  "docs": "done"
  },
  "PRJ-0181": {
   "id": "1474426781",
   "hash": "956b1ccb264ad38e",
   "url": "https://github.com/jeong-jihyun/paid-study-group-automation",
   "time": "2026-11-27 21:47",
-  "result": "생성 https://github.com/jeong-jihyun/paid-study-group-automation"
+  "result": "생성 https://github.com/jeong-jihyun/paid-study-group-automation",
+  "docs": "done"
  },
  "PRJ-0182": {
   "id": "1474426860",
   "hash": "aede3f0407a915cd",
   "url": "https://github.com/jeong-jihyun/funding-social-invest-platform",
   "time": "2026-11-27 21:47",
-  "result": "생성 https://github.com/jeong-jihyun/funding-social-invest-platform"
+  "result": "생성 https://github.com/jeong-jihyun/funding-social-invest-platform",
+  "docs": "done"
  },
  "PRJ-0183": {
   "id": "1474426937",
   "hash": "118b596072423d4c",
   "url": "https://github.com/jeong-jihyun/talent-sharing-marketplace",
   "time": "2026-11-27 21:47",
-  "result": "생성 https://github.com/jeong-jihyun/talent-sharing-marketplace"
+  "result": "생성 https://github.com/jeong-jihyun/talent-sharing-marketplace",
+  "docs": "done"
  },
  "PRJ-0184": {
   "id": "1474427021",
   "hash": "043b9eb9431d3440",
   "url": "https://github.com/jeong-jihyun/local-social-commerce",
   "time": "2026-11-27 21:47",
-  "result": "생성 https://github.com/jeong-jihyun/local-social-commerce"
+  "result": "생성 https://github.com/jeong-jihyun/local-social-commerce",
+  "docs": "done"
  },
  "PRJ-0185": {
   "id": "1474427126",
   "hash": "23c34235d238ada8",
   "url": "https://github.com/jeong-jihyun/mentoring-auto-matching-platform",
   "time": "2026-11-27 21:47",
-  "result": "생성 https://github.com/jeong-jihyun/mentoring-auto-matching-platform"
+  "result": "생성 https://github.com/jeong-jihyun/mentoring-auto-matching-platform",
+  "docs": "done"
  },
  "PRJ-0186": {
   "id": "1474427197",
   "hash": "6183ee1e5921c699",
   "url": "https://github.com/jeong-jihyun/rpa-consulting-service",
   "time": "2026-11-27 21:48",
-  "result": "생성 https://github.com/jeong-jihyun/rpa-consulting-service"
+  "result": "생성 https://github.com/jeong-jihyun/rpa-consulting-service",
+  "docs": "done"
  },
  "PRJ-0187": {
   "id": "1474427274",
   "hash": "afd0beab84b1543a",
   "url": "https://github.com/jeong-jihyun/python-automation-script-shop",
   "time": "2026-11-27 21:48",
-  "result": "생성 https://github.com/jeong-jihyun/python-automation-script-shop"
+  "result": "생성 https://github.com/jeong-jihyun/python-automation-script-shop",
+  "docs": "done"
  },
  "PRJ-0188": {
   "id": "1474427345",
   "hash": "bf85cca6197e851d",
   "url": "https://github.com/jeong-jihyun/hr-onboarding-automation-saas",
   "time": "2026-11-27 21:48",
-  "result": "생성 https://github.com/jeong-jihyun/hr-onboarding-automation-saas"
+  "result": "생성 https://github.com/jeong-jihyun/hr-onboarding-automation-saas",
+  "docs": "done"
  },
  "PRJ-0189": {
   "id": "1474427449",
   "hash": "b4c9144d5829c4a2",
   "url": "https://github.com/jeong-jihyun/inventory-purchase-order-automation",
   "time": "2026-11-27 21:48",
-  "result": "생성 https://github.com/jeong-jihyun/inventory-purchase-order-automation"
+  "result": "생성 https://github.com/jeong-jihyun/inventory-purchase-order-automation",
+  "docs": "done"
  },
  "PRJ-0190": {
   "id": "1474427541",
   "hash": "31792003cb4bacbf",
   "url": "https://github.com/jeong-jihyun/power-automate-template-shop",
   "time": "2026-11-27 21:48",
-  "result": "생성 https://github.com/jeong-jihyun/power-automate-template-shop"
+  "result": "생성 https://github.com/jeong-jihyun/power-automate-template-shop",
+  "docs": "done"
  },
  "PRJ-0191": {
   "id": "1474427639",
   "hash": "379b8a68cfd4644d",
   "url": "https://github.com/jeong-jihyun/automated-report-generator",
   "time": "2026-11-27 21:48",
-  "result": "생성 https://github.com/jeong-jihyun/automated-report-generator"
+  "result": "생성 https://github.com/jeong-jihyun/automated-report-generator",
+  "docs": "done"
  },
  "PRJ-0192": {
   "id": "1474427723",
   "hash": "09d42954cb233164",
   "url": "https://github.com/jeong-jihyun/kakaowork-bot-development",
   "time": "2026-11-27 21:48",
-  "result": "생성 https://github.com/jeong-jihyun/kakaowork-bot-development"
+  "result": "생성 https://github.com/jeong-jihyun/kakaowork-bot-development",
+  "docs": "done"
  },
  "PRJ-0193": {
   "id": "1474427796",
   "hash": "22d0a2923902d173",
   "url": "https://github.com/jeong-jihyun/data-cleansing-service",
   "time": "2026-11-27 21:48",
-  "result": "생성 https://github.com/jeong-jihyun/data-cleansing-service"
+  "result": "생성 https://github.com/jeong-jihyun/data-cleansing-service",
+  "docs": "done"
  },
  "PRJ-0194": {
   "id": "1474427877",
   "hash": "696845ba3b0e3a8d",
   "url": "https://github.com/jeong-jihyun/ai-erp-integration-automation",
   "time": "2026-11-27 21:48",
-  "result": "생성 https://github.com/jeong-jihyun/ai-erp-integration-automation"
+  "result": "생성 https://github.com/jeong-jihyun/ai-erp-integration-automation",
+  "docs": "done"
  },
  "PRJ-0195": {
   "id": "1474427951",
   "hash": "0babe3a06bc5a6e4",
   "url": "https://github.com/jeong-jihyun/crm-customer-journey-build",
   "time": "2026-11-27 21:48",
-  "result": "생성 https://github.com/jeong-jihyun/crm-customer-journey-build"
+  "result": "생성 https://github.com/jeong-jihyun/crm-customer-journey-build",
+  "docs": "done"
  },
  "PRJ-0196": {
   "id": "1474428053",
   "hash": "8c1584db3dca328e",
   "url": "https://github.com/jeong-jihyun/character-ip-licensing",
   "time": "2026-11-27 21:48",
-  "result": "생성 https://github.com/jeong-jihyun/character-ip-licensing"
+  "result": "생성 https://github.com/jeong-jihyun/character-ip-licensing",
+  "docs": "done"
  },
  "PRJ-0197": {
   "id": "1474428144",
   "hash": "c5ced9ecfe9feed9",
   "url": "https://github.com/jeong-jihyun/photo-copyright-agency",
   "time": "2026-11-27 21:48",
-  "result": "생성 https://github.com/jeong-jihyun/photo-copyright-agency"
+  "result": "생성 https://github.com/jeong-jihyun/photo-copyright-agency",
+  "docs": "done"
  },
  "PRJ-0198": {
   "id": "1474428230",
   "hash": "94332755ccae16ab",
   "url": "https://github.com/jeong-jihyun/software-patent-licensing",
   "time": "2026-11-27 21:49",
-  "result": "생성 https://github.com/jeong-jihyun/software-patent-licensing"
+  "result": "생성 https://github.com/jeong-jihyun/software-patent-licensing",
+  "docs": "done"
  },
  "PRJ-0199": {
   "id": "1474428330",
   "hash": "2867508cb0aa0d5c",
   "url": "https://github.com/jeong-jihyun/music-copyright-trust-income",
   "time": "2026-11-27 21:49",
-  "result": "생성 https://github.com/jeong-jihyun/music-copyright-trust-income"
+  "result": "생성 https://github.com/jeong-jihyun/music-copyright-trust-income",
+  "docs": "done"
  },
  "PRJ-0200": {
   "id": "1474428441",
   "hash": "44dd5c74f84ab72b",
   "url": "https://github.com/jeong-jihyun/trademark-registration-licensing",
   "time": "2026-11-27 21:49",
-  "result": "생성 https://github.com/jeong-jihyun/trademark-registration-licensing"
+  "result": "생성 https://github.com/jeong-jihyun/trademark-registration-licensing",
+  "docs": "done"
  },
  "PRJ-0201": {
   "id": "1474428542",
   "hash": "7678d0af9dda67a6",
   "url": "https://github.com/jeong-jihyun/mcp-server-development-sales",
   "time": "2026-11-27 21:49",
-  "result": "생성 https://github.com/jeong-jihyun/mcp-server-development-sales"
+  "result": "생성 https://github.com/jeong-jihyun/mcp-server-development-sales",
+  "docs": "done"
  },
  "PRJ-0202": {
   "id": "1474428610",
   "hash": "51dc54a3f8c0d05b",
   "url": "https://github.com/jeong-jihyun/smb-ai-agent-build-agency",
   "time": "2026-11-27 21:49",
-  "result": "생성 https://github.com/jeong-jihyun/smb-ai-agent-build-agency"
+  "result": "생성 https://github.com/jeong-jihyun/smb-ai-agent-build-agency",
+  "docs": "done"
  },
  "PRJ-0203": {
   "id": "1474428709",
   "hash": "58d7a15299e6ac8e",
   "url": "https://github.com/jeong-jihyun/broker-api-trade-analytics-saas",
   "time": "2026-11-27 21:49",
-  "result": "생성 https://github.com/jeong-jihyun/broker-api-trade-analytics-saas"
+  "result": "생성 https://github.com/jeong-jihyun/broker-api-trade-analytics-saas",
+  "docs": "done"
  },
  "PRJ-0204": {
   "id": "1474428819",
   "hash": "65a423f8abbedc35",
   "url": "https://github.com/jeong-jihyun/tax-invoice-vat-organizer",
   "time": "2026-11-27 21:49",
-  "result": "생성 https://github.com/jeong-jihyun/tax-invoice-vat-organizer"
+  "result": "생성 https://github.com/jeong-jihyun/tax-invoice-vat-organizer",
+  "docs": "done"
  },
  "PRJ-0205": {
   "id": "1474428896",
   "hash": "0f353cd9fb49d630",
   "url": "https://github.com/jeong-jihyun/job-posting-resume-ai",
   "time": "2026-11-27 21:49",
-  "result": "생성 https://github.com/jeong-jihyun/job-posting-resume-ai"
+  "result": "생성 https://github.com/jeong-jihyun/job-posting-resume-ai",
+  "docs": "done"
  },
  "PRJ-0206": {
   "id": "1474428982",
   "hash": "527ebd3321de0a40",
   "url": "https://github.com/jeong-jihyun/app-review-analysis-reply-saas",
   "time": "2026-11-27 21:49",
-  "result": "생성 https://github.com/jeong-jihyun/app-review-analysis-reply-saas"
+  "result": "생성 https://github.com/jeong-jihyun/app-review-analysis-reply-saas",
+  "docs": "done"
  },
  "PRJ-0207": {
   "id": "1474429084",
   "hash": "2bd5fcfee2cc04a4",
   "url": "https://github.com/jeong-jihyun/ai-shorts-auto-channel",
   "time": "2026-11-27 21:49",
-  "result": "생성 https://github.com/jeong-jihyun/ai-shorts-auto-channel"
+  "result": "생성 https://github.com/jeong-jihyun/ai-shorts-auto-channel",
+  "docs": "done"
  },
  "PRJ-0208": {
   "id": "1474429176",
   "hash": "16c94996ed296cd1",
   "url": "https://github.com/jeong-jihyun/chrome-extension-subscription",
   "time": "2026-11-27 21:49",
-  "result": "생성 https://github.com/jeong-jihyun/chrome-extension-subscription"
+  "result": "생성 https://github.com/jeong-jihyun/chrome-extension-subscription",
+  "docs": "done"
  },
  "PRJ-0209": {
   "id": "1474429275",
   "hash": "ccbeea284db049ce",
   "url": "https://github.com/jeong-jihyun/geo-ai-search-visibility-monitor",
   "time": "2026-11-27 21:50",
-  "result": "생성 https://github.com/jeong-jihyun/geo-ai-search-visibility-monitor"
+  "result": "생성 https://github.com/jeong-jihyun/geo-ai-search-visibility-monitor",
+  "docs": "done"
  },
  "PRJ-0210": {
   "id": "1474429365",
   "hash": "02a7be4ea96f0744",
   "url": "https://github.com/jeong-jihyun/ai-product-detail-page-generator",
   "time": "2026-11-27 21:50",
-  "result": "생성 https://github.com/jeong-jihyun/ai-product-detail-page-generator"
+  "result": "생성 https://github.com/jeong-jihyun/ai-product-detail-page-generator",
+  "docs": "done"
  },
  "PRJ-0211": {
   "id": "1474429457",
   "hash": "22006f21b882d4ed",
   "url": "https://github.com/jeong-jihyun/local-llm-onprem-consulting",
   "time": "2026-11-27 21:50",
-  "result": "생성 https://github.com/jeong-jihyun/local-llm-onprem-consulting"
+  "result": "생성 https://github.com/jeong-jihyun/local-llm-onprem-consulting",
+  "docs": "done"
  },
  "PRJ-0212": {
   "id": "1474429556",
   "hash": "8236562b13677fd1",
   "url": "https://github.com/jeong-jihyun/internal-doc-rag-chatbot",
   "time": "2026-11-27 21:50",
-  "result": "생성 https://github.com/jeong-jihyun/internal-doc-rag-chatbot"
+  "result": "생성 https://github.com/jeong-jihyun/internal-doc-rag-chatbot",
+  "docs": "done"
  },
  "PRJ-0213": {
   "id": "1474429647",
   "hash": "f2ba99bed466aa48",
   "url": "https://github.com/jeong-jihyun/ai-voice-reservation-bot",
   "time": "2026-11-27 21:50",
-  "result": "생성 https://github.com/jeong-jihyun/ai-voice-reservation-bot"
+  "result": "생성 https://github.com/jeong-jihyun/ai-voice-reservation-bot",
+  "docs": "done"
  },
  "PRJ-0214": {
   "id": "1474429755",
   "hash": "96db171e2b1bcb4f",
   "url": "https://github.com/jeong-jihyun/minecraft-server-plugin-sales",
   "time": "2026-11-27 21:50",
-  "result": "생성 https://github.com/jeong-jihyun/minecraft-server-plugin-sales"
+  "result": "생성 https://github.com/jeong-jihyun/minecraft-server-plugin-sales",
+  "docs": "done"
  },
  "PRJ-0215": {
   "id": "1474429848",
   "hash": "717127a49c5d437c",
   "url": "https://github.com/jeong-jihyun/3d-printing-model-subscription",
   "time": "2026-11-27 21:50",
-  "result": "생성 https://github.com/jeong-jihyun/3d-printing-model-subscription"
+  "result": "생성 https://github.com/jeong-jihyun/3d-printing-model-subscription",
+  "docs": "done"
  },
  "PRJ-0216": {
   "id": "1474429917",
   "hash": "812e926479a521ca",
   "url": "https://github.com/jeong-jihyun/book-review-blog-seo-automation",
   "time": "2026-11-27 21:50",
-  "result": "생성 https://github.com/jeong-jihyun/book-review-blog-seo-automation"
+  "result": "생성 https://github.com/jeong-jihyun/book-review-blog-seo-automation",
+  "docs": "done"
  },
  "PRJ-0217": {
   "id": "1474429997",
   "hash": "1030f4bb5f648aa7",
   "url": "https://github.com/jeong-jihyun/ai-agent-quality-cost-monitor",
   "time": "2026-11-27 21:50",
-  "result": "생성 https://github.com/jeong-jihyun/ai-agent-quality-cost-monitor"
+  "result": "생성 https://github.com/jeong-jihyun/ai-agent-quality-cost-monitor",
+  "docs": "done"
  },
  "PRJ-0218": {
   "id": "1474430094",
   "hash": "6b6163a6a6c00650",
   "url": "https://github.com/jeong-jihyun/health-data-menu-recommendation-app",
   "time": "2026-11-27 21:50",
-  "result": "생성 https://github.com/jeong-jihyun/health-data-menu-recommendation-app"
+  "result": "생성 https://github.com/jeong-jihyun/health-data-menu-recommendation-app",
+  "docs": "done"
  },
  "PRJ-0219": {
   "id": "1474430184",
   "hash": "1a133300b448b81d",
   "url": "https://github.com/jeong-jihyun/barcode-scanner-inventory-app",
   "time": "2026-11-27 21:50",
-  "result": "생성 https://github.com/jeong-jihyun/barcode-scanner-inventory-app"
+  "result": "생성 https://github.com/jeong-jihyun/barcode-scanner-inventory-app",
+  "docs": "done"
  },
  "PRJ-0220": {
   "id": "1474430268",
   "hash": "30dbcc9e9448b5b1",
   "url": "https://github.com/jeong-jihyun/fin-it-automation-consulting",
   "time": "2026-11-27 21:51",
-  "result": "생성 https://github.com/jeong-jihyun/fin-it-automation-consulting"
+  "result": "생성 https://github.com/jeong-jihyun/fin-it-automation-consulting",
+  "docs": "done"
  },
  "PRJ-0221": {
   "id": "1474430350",
   "hash": "34584206601d2b80",
   "url": "https://github.com/jeong-jihyun/agent-skill-template-package",
   "time": "2026-11-27 21:51",
-  "result": "생성 https://github.com/jeong-jihyun/agent-skill-template-package"
+  "result": "생성 https://github.com/jeong-jihyun/agent-skill-template-package",
+  "docs": "done"
  },
  "PRJ-0222": {
   "id": "1474430441",
   "hash": "ee8b8322b3d93821",
   "url": "https://github.com/jeong-jihyun/agent-api-metered-billing",
   "time": "2026-11-27 21:51",
-  "result": "생성 https://github.com/jeong-jihyun/agent-api-metered-billing"
+  "result": "생성 https://github.com/jeong-jihyun/agent-api-metered-billing",
+  "docs": "done"
  },
  "PRJ-0223": {
   "id": "1474430531",
   "hash": "1af37d467e472adf",
   "url": "https://github.com/jeong-jihyun/vibe-coding-mvp-agency",
   "time": "2026-11-27 21:51",
-  "result": "생성 https://github.com/jeong-jihyun/vibe-coding-mvp-agency"
+  "result": "생성 https://github.com/jeong-jihyun/vibe-coding-mvp-agency",
+  "docs": "done"
  },
  "PRJ-0224": {
   "id": "1474430616",
   "hash": "c71b6e1fe291f75d",
   "url": "https://github.com/jeong-jihyun/notion-template-shop",
   "time": "2026-11-27 21:51",
-  "result": "생성 https://github.com/jeong-jihyun/notion-template-shop"
+  "result": "생성 https://github.com/jeong-jihyun/notion-template-shop",
+  "docs": "done"
  },
  "PRJ-0225": {
   "id": "1474430704",
   "hash": "f7de5b43cec674f8",
   "url": "https://github.com/jeong-jihyun/longform-to-shortform-clipping",
   "time": "2026-11-27 21:51",
-  "result": "생성 https://github.com/jeong-jihyun/longform-to-shortform-clipping"
+  "result": "생성 https://github.com/jeong-jihyun/longform-to-shortform-clipping",
+  "docs": "done"
  },
  "PRJ-0226": {
   "id": "1474430804",
   "hash": "c045284036fe3e24",
   "url": "https://github.com/jeong-jihyun/ai-ugc-ad-video-agency",
   "time": "2026-11-27 21:51",
-  "result": "생성 https://github.com/jeong-jihyun/ai-ugc-ad-video-agency"
+  "result": "생성 https://github.com/jeong-jihyun/ai-ugc-ad-video-agency",
+  "docs": "done"
  },
  "PRJ-0227": {
   "id": "1474430922",
   "hash": "48e4aca2715d0785",
   "url": "https://github.com/jeong-jihyun/price-monitor-repricing-tool",
   "time": "2026-11-27 21:51",
-  "result": "생성 https://github.com/jeong-jihyun/price-monitor-repricing-tool"
+  "result": "생성 https://github.com/jeong-jihyun/price-monitor-repricing-tool",
+  "docs": "done"
  },
  "PRJ-0228": {
   "id": "1474430999",
   "hash": "8b984894987f599e",
   "url": "https://github.com/jeong-jihyun/ai-video-subtitle-localization",
   "time": "2026-11-27 21:51",
-  "result": "생성 https://github.com/jeong-jihyun/ai-video-subtitle-localization"
+  "result": "생성 https://github.com/jeong-jihyun/ai-video-subtitle-localization",
+  "docs": "done"
  },
  "PRJ-0229": {
   "id": "1474431081",
   "hash": "ffe3542a6a57913b",
   "url": "https://github.com/jeong-jihyun/ai-audiobook-production-distribution",
   "time": "2026-11-27 21:51",
-  "result": "생성 https://github.com/jeong-jihyun/ai-audiobook-production-distribution"
+  "result": "생성 https://github.com/jeong-jihyun/ai-audiobook-production-distribution",
+  "docs": "done"
  },
  "PRJ-0230": {
   "id": "1474431162",
   "hash": "930d430dbbc0b271",
   "url": "https://github.com/jeong-jihyun/teacher-worksheet-materials-shop",
   "time": "2026-11-27 21:51",
-  "result": "생성 https://github.com/jeong-jihyun/teacher-worksheet-materials-shop"
+  "result": "생성 https://github.com/jeong-jihyun/teacher-worksheet-materials-shop",
+  "docs": "done"
  },
  "PRJ-0231": {
   "id": "1474431252",
   "hash": "6a5632bb023640b1",
   "url": "https://github.com/jeong-jihyun/ai-avatar-promo-video-service",
   "time": "2026-11-27 21:51",
-  "result": "생성 https://github.com/jeong-jihyun/ai-avatar-promo-video-service"
+  "result": "생성 https://github.com/jeong-jihyun/ai-avatar-promo-video-service",
+  "docs": "done"
  },
  "PRJ-0232": {
   "id": "1474431340",
   "hash": "fb87852a29455bb5",
   "url": "https://github.com/jeong-jihyun/vibe-coding-app-boilerplate",
   "time": "2026-11-27 21:52",
-  "result": "생성 https://github.com/jeong-jihyun/vibe-coding-app-boilerplate"
+  "result": "생성 https://github.com/jeong-jihyun/vibe-coding-app-boilerplate",
+  "docs": "done"
  },
  "PRJ-0233": {
   "id": "1474431433",
   "hash": "04813049859e54e7",
   "url": "https://github.com/jeong-jihyun/ai-training-data-labeling-curation",
   "time": "2026-11-27 21:52",
-  "result": "생성 https://github.com/jeong-jihyun/ai-training-data-labeling-curation"
+  "result": "생성 https://github.com/jeong-jihyun/ai-training-data-labeling-curation",
+  "docs": "done"
  },
  "PRJ-0234": {
   "id": "1474431518",
   "hash": "16a8730e847ece32",
   "url": "https://github.com/jeong-jihyun/virtual-ai-influencer-ops",
   "time": "2026-11-27 21:52",
-  "result": "생성 https://github.com/jeong-jihyun/virtual-ai-influencer-ops"
+  "result": "생성 https://github.com/jeong-jihyun/virtual-ai-influencer-ops",
+  "docs": "done"
  },
  "PRJ-0235": {
   "id": "1474431599",
   "hash": "2859c773c11f2d3e",
   "url": "https://github.com/jeong-jihyun/paid-curation-newsletter",
   "time": "2026-11-27 21:52",
-  "result": "생성 https://github.com/jeong-jihyun/paid-curation-newsletter"
+  "result": "생성 https://github.com/jeong-jihyun/paid-curation-newsletter",
+  "docs": "done"
  },
  "PRJ-0236": {
   "id": "1474431710",
   "hash": "67450cdd0145fbd4",
   "url": "https://github.com/jeong-jihyun/narajangteo-bid-alert-service",
   "time": "2026-11-27 21:52",
-  "result": "생성 https://github.com/jeong-jihyun/narajangteo-bid-alert-service"
+  "result": "생성 https://github.com/jeong-jihyun/narajangteo-bid-alert-service",
+  "docs": "done"
  },
  "PRJ-0237": {
   "id": "1474431805",
   "hash": "ae51044588f9fd4b",
   "url": "https://github.com/jeong-jihyun/ai-product-sourcing-market-report",
   "time": "2026-11-27 21:52",
-  "result": "생성 https://github.com/jeong-jihyun/ai-product-sourcing-market-report"
+  "result": "생성 https://github.com/jeong-jihyun/ai-product-sourcing-market-report",
+  "docs": "done"
  },
  "PRJ-0238": {
   "id": "1474431885",
   "hash": "1dfbc33af383dceb",
   "url": "https://github.com/jeong-jihyun/crawled-data-api-sales",
   "time": "2026-11-27 21:52",
-  "result": "생성 https://github.com/jeong-jihyun/crawled-data-api-sales"
+  "result": "생성 https://github.com/jeong-jihyun/crawled-data-api-sales",
+  "docs": "done"
  },
  "PRJ-0239": {
   "id": "1474431980",
   "hash": "71a45899ab27425c",
   "url": "https://github.com/jeong-jihyun/ai-training-dataset-licensing",
   "time": "2026-11-27 21:52",
-  "result": "생성 https://github.com/jeong-jihyun/ai-training-dataset-licensing"
+  "result": "생성 https://github.com/jeong-jihyun/ai-training-dataset-licensing",
+  "docs": "done"
  },
  "PRJ-0240": {
   "id": "1474432064",
   "hash": "fa7b27a5bc9846b9",
   "url": "https://github.com/jeong-jihyun/ai-style-lora-model-sales",
   "time": "2026-11-27 21:52",
-  "result": "생성 https://github.com/jeong-jihyun/ai-style-lora-model-sales"
+  "result": "생성 https://github.com/jeong-jihyun/ai-style-lora-model-sales",
+  "docs": "done"
  },
  "PRJ-0241": {
   "id": "1474432181",
   "hash": "3ca3d25a6340d5a3",
   "url": "https://github.com/jeong-jihyun/agent-audit-log-permission-governance",
   "time": "2026-11-27 21:52",
-  "result": "생성 https://github.com/jeong-jihyun/agent-audit-log-permission-governance"
+  "result": "생성 https://github.com/jeong-jihyun/agent-audit-log-permission-governance",
+  "docs": "done"
  },
  "PRJ-0242": {
   "id": "1474432313",
   "hash": "3c7a98f2fc79f4b3",
   "url": "https://github.com/jeong-jihyun/agent-evaluation-testset-agency",
   "time": "2026-11-27 21:53",
-  "result": "생성 https://github.com/jeong-jihyun/agent-evaluation-testset-agency"
+  "result": "생성 https://github.com/jeong-jihyun/agent-evaluation-testset-agency",
+  "docs": "done"
  },
  "PRJ-0243": {
   "id": "1474432420",
   "hash": "7a561d3a2c844a12",
   "url": "https://github.com/jeong-jihyun/industry-rag-bot-template",
   "time": "2026-11-27 21:53",
-  "result": "생성 https://github.com/jeong-jihyun/industry-rag-bot-template"
+  "result": "생성 https://github.com/jeong-jihyun/industry-rag-bot-template",
+  "docs": "done"
  },
  "PRJ-0244": {
   "id": "1474432539",
   "hash": "c553f6c6cd94ce4f",
   "url": "https://github.com/jeong-jihyun/ai-shopping-agent-product-data-optimizer",
   "time": "2026-11-27 21:53",
-  "result": "생성 https://github.com/jeong-jihyun/ai-shopping-agent-product-data-optimizer"
+  "result": "생성 https://github.com/jeong-jihyun/ai-shopping-agent-product-data-optimizer",
+  "docs": "done"
  },
  "PRJ-0245": {
   "id": "1474432613",
   "hash": "57bca67d673a27a4",
   "url": "https://github.com/jeong-jihyun/geo-content-agency",
   "time": "2026-11-27 21:53",
-  "result": "생성 https://github.com/jeong-jihyun/geo-content-agency"
+  "result": "생성 https://github.com/jeong-jihyun/geo-content-agency",
+  "docs": "done"
  },
  "PRJ-0246": {
   "id": "1474432722",
   "hash": "2e5282df244c7e30",
   "url": "https://github.com/jeong-jihyun/voice-agent-scenario-design-agency",
   "time": "2026-11-27 21:53",
-  "result": "생성 https://github.com/jeong-jihyun/voice-agent-scenario-design-agency"
+  "result": "생성 https://github.com/jeong-jihyun/voice-agent-scenario-design-agency",
+  "docs": "done"
  },
  "PRJ-0247": {
   "id": "1474432826",
   "hash": "e1abe9de37502844",
   "url": "https://github.com/jeong-jihyun/ondevice-ai-app-bundle",
   "time": "2026-11-27 21:53",
-  "result": "생성 https://github.com/jeong-jihyun/ondevice-ai-app-bundle"
+  "result": "생성 https://github.com/jeong-jihyun/ondevice-ai-app-bundle",
+  "docs": "done"
  },
  "PRJ-0248": {
   "id": "1474432918",
   "hash": "75a8de556f16b5ed",
   "url": "https://github.com/jeong-jihyun/shortform-hook-ab-test-service",
   "time": "2026-11-27 21:53",
-  "result": "생성 https://github.com/jeong-jihyun/shortform-hook-ab-test-service"
+  "result": "생성 https://github.com/jeong-jihyun/shortform-hook-ab-test-service",
+  "docs": "done"
  },
  "PRJ-0249": {
   "id": "1474433008",
   "hash": "f19fb2a361020035",
   "url": "https://github.com/jeong-jihyun/invoice-email-ledger-sync",
   "time": "2026-11-27 21:53",
-  "result": "생성 https://github.com/jeong-jihyun/invoice-email-ledger-sync"
+  "result": "생성 https://github.com/jeong-jihyun/invoice-email-ledger-sync",
+  "docs": "done"
  },
  "PRJ-0250": {
   "id": "1474433109",
   "hash": "8c1ebed20f48ae6c",
   "url": "https://github.com/jeong-jihyun/receivables-reminder-automation",
   "time": "2026-11-27 21:53",
-  "result": "생성 https://github.com/jeong-jihyun/receivables-reminder-automation"
+  "result": "생성 https://github.com/jeong-jihyun/receivables-reminder-automation",
+  "docs": "done"
  },
  "PRJ-0251": {
-  "time": "2026-11-27 21:59",
-  "result": "GitHub 한도 초과: You have exceeded a secondary rate limit and have been temporarily blocked from content creation. Please retry your request again later. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) If you reach out to GitHub Support for help, please include the request ID 0640:37EFB9:4E53C5:FAD88E:6B097EC2 and timestamp 2026-11-27 12:59:46 UTC. - 내일 이어서 진행"
+  "time": "2026-11-27 22:50",
+  "result": "생성 https://github.com/jeong-jihyun/solo-business-ai-assistant",
+  "id": "1474493138",
+  "hash": "8f8e77de76afee5e",
+  "url": "https://github.com/jeong-jihyun/solo-business-ai-assistant",
+  "docs": "done"
+ },
+ "PRJ-0252": {
+  "id": "1474493267",
+  "hash": "10ebc25d26f33a66",
+  "url": "https://github.com/jeong-jihyun/coding-agent-rules-marketplace",
+  "docs": "done",
+  "time": "2026-11-27 22:50",
+  "result": "생성 https://github.com/jeong-jihyun/coding-agent-rules-marketplace"
+ },
+ "PRJ-0253": {
+  "id": "1474493398",
+  "hash": "f09e3a0293beca92",
+  "url": "https://github.com/jeong-jihyun/smartstore-cs-reply-automation",
+  "docs": "done",
+  "time": "2026-11-27 22:50",
+  "result": "생성 https://github.com/jeong-jihyun/smartstore-cs-reply-automation"
+ },
+ "PRJ-0254": {
+  "id": "1474493532",
+  "hash": "0cd82937876c9f6f",
+  "url": "https://github.com/jeong-jihyun/ai-resume-photo-portfolio-site",
+  "docs": "done",
+  "time": "2026-11-27 22:51",
+  "result": "생성 https://github.com/jeong-jihyun/ai-resume-photo-portfolio-site"
+ },
+ "PRJ-0255": {
+  "id": "1474493664",
+  "hash": "99ec020b051d4c86",
+  "url": "https://github.com/jeong-jihyun/smb-ai-adoption-community",
+  "docs": "done",
+  "time": "2026-11-27 22:51",
+  "result": "생성 https://github.com/jeong-jihyun/smb-ai-adoption-community"
+ },
+ "PRJ-0256": {
+  "id": "1474493803",
+  "hash": "911afd488fc40fec",
+  "url": "https://github.com/jeong-jihyun/agent-marketplace-listing-products",
+  "docs": "done",
+  "time": "2026-11-27 22:51",
+  "result": "생성 https://github.com/jeong-jihyun/agent-marketplace-listing-products"
+ },
+ "PRJ-0257": {
+  "id": "1474493923",
+  "hash": "5312d01dfdffa9cd",
+  "url": "https://github.com/jeong-jihyun/ecommerce-return-exchange-automation",
+  "docs": "done",
+  "time": "2026-11-27 22:51",
+  "result": "생성 https://github.com/jeong-jihyun/ecommerce-return-exchange-automation"
+ },
+ "PRJ-0258": {
+  "id": "1474494054",
+  "hash": "fa7cf1deacf99dfd",
+  "url": "https://github.com/jeong-jihyun/personal-data-vault-ai-memory",
+  "docs": "done",
+  "time": "2026-11-27 22:51",
+  "result": "생성 https://github.com/jeong-jihyun/personal-data-vault-ai-memory"
+ },
+ "PRJ-0259": {
+  "id": "1474494182",
+  "hash": "6a18d0b9508bf1d1",
+  "url": "https://github.com/jeong-jihyun/monthly-kpi-auto-report-agency",
+  "docs": "done",
+  "time": "2026-11-27 22:51",
+  "result": "생성 https://github.com/jeong-jihyun/monthly-kpi-auto-report-agency"
+ },
+ "PRJ-0260": {
+  "id": "1474494312",
+  "hash": "2f37898d94b07593",
+  "url": "https://github.com/jeong-jihyun/subscription-mrr-churn-simulator",
+  "docs": "done",
+  "time": "2026-11-27 22:51",
+  "result": "생성 https://github.com/jeong-jihyun/subscription-mrr-churn-simulator"
+ },
+ "PRJ-0261": {
+  "id": "1474494451",
+  "hash": "94c1f8500b6e0ecc",
+  "url": "https://github.com/jeong-jihyun/freelancer-rate-quote-calculator",
+  "docs": "done",
+  "time": "2026-11-27 22:51",
+  "result": "생성 https://github.com/jeong-jihyun/freelancer-rate-quote-calculator"
+ },
+ "PRJ-0262": {
+  "id": "1474494581",
+  "hash": "5b843c8e1e979e58",
+  "url": "https://github.com/jeong-jihyun/solo-tax-calendar-reminder",
+  "docs": "done",
+  "time": "2026-11-27 22:52",
+  "result": "생성 https://github.com/jeong-jihyun/solo-tax-calendar-reminder"
+ },
+ "PRJ-0263": {
+  "id": "1474494685",
+  "hash": "948a31909f98a09a",
+  "url": "https://github.com/jeong-jihyun/stock-runout-predictor",
+  "docs": "done",
+  "time": "2026-11-27 22:52",
+  "result": "생성 https://github.com/jeong-jihyun/stock-runout-predictor"
+ },
+ "PRJ-0264": {
+  "id": "1474494837",
+  "hash": "a6988de7ee01e800",
+  "url": "https://github.com/jeong-jihyun/delivery-app-fee-comparison",
+  "docs": "done",
+  "time": "2026-11-27 22:52",
+  "result": "생성 https://github.com/jeong-jihyun/delivery-app-fee-comparison"
+ },
+ "PRJ-0265": {
+  "id": "1474494971",
+  "hash": "d78d90f018fe76e3",
+  "url": "https://github.com/jeong-jihyun/place-listing-management-agency",
+  "docs": "done",
+  "time": "2026-11-27 22:52",
+  "result": "생성 https://github.com/jeong-jihyun/place-listing-management-agency"
+ },
+ "PRJ-0266": {
+  "id": "1474495090",
+  "hash": "a6d8758c48949ce4",
+  "url": "https://github.com/jeong-jihyun/churn-prediction-repurchase-alert",
+  "docs": "done",
+  "time": "2026-11-27 22:52",
+  "result": "생성 https://github.com/jeong-jihyun/churn-prediction-repurchase-alert"
+ },
+ "PRJ-0267": {
+  "id": "1474495221",
+  "hash": "105c306eb5436c8f",
+  "url": "https://github.com/jeong-jihyun/chatgpt-app-integration-service",
+  "docs": "done",
+  "time": "2026-11-27 22:52",
+  "result": "생성 https://github.com/jeong-jihyun/chatgpt-app-integration-service"
+ },
+ "PRJ-0268": {
+  "id": "1474495345",
+  "hash": "48a67eb57c77eb7a",
+  "url": "https://github.com/jeong-jihyun/ai-virtual-model-fitting-shots",
+  "docs": "done",
+  "time": "2026-11-27 22:52",
+  "result": "생성 https://github.com/jeong-jihyun/ai-virtual-model-fitting-shots"
+ },
+ "PRJ-0269": {
+  "id": "1474495493",
+  "hash": "44b3200288433fef",
+  "url": "https://github.com/jeong-jihyun/livecommerce-script-caption-automation",
+  "docs": "done",
+  "time": "2026-11-27 22:52",
+  "result": "생성 https://github.com/jeong-jihyun/livecommerce-script-caption-automation"
+ },
+ "PRJ-0270": {
+  "id": "1474495610",
+  "hash": "5b41b07023cd292a",
+  "url": "https://github.com/jeong-jihyun/income-tax-simulation-service",
+  "docs": "done",
+  "time": "2026-11-27 22:52",
+  "result": "생성 https://github.com/jeong-jihyun/income-tax-simulation-service"
+ },
+ "PRJ-0271": {
+  "id": "1474495744",
+  "hash": "12dd4286d8acc3d9",
+  "url": "https://github.com/jeong-jihyun/etf-rebalancing-alert-service",
+  "docs": "done",
+  "time": "2026-11-27 22:53",
+  "result": "생성 https://github.com/jeong-jihyun/etf-rebalancing-alert-service"
+ },
+ "PRJ-0272": {
+  "id": "1474495875",
+  "hash": "ec28bf8975757f5b",
+  "url": "https://github.com/jeong-jihyun/web-accessibility-audit-saas",
+  "docs": "done",
+  "time": "2026-11-27 22:53",
+  "result": "생성 https://github.com/jeong-jihyun/web-accessibility-audit-saas"
+ },
+ "PRJ-0273": {
+  "id": "1474496007",
+  "hash": "330a896272297487",
+  "url": "https://github.com/jeong-jihyun/meeting-action-item-ticket-generator",
+  "docs": "done",
+  "time": "2026-11-27 22:53",
+  "result": "생성 https://github.com/jeong-jihyun/meeting-action-item-ticket-generator"
+ },
+ "PRJ-0274": {
+  "id": "1474496171",
+  "hash": "f5d8815e1bb4dc95",
+  "url": "https://github.com/jeong-jihyun/personalized-cold-email-agency",
+  "docs": "done",
+  "time": "2026-11-27 22:53",
+  "result": "생성 https://github.com/jeong-jihyun/personalized-cold-email-agency"
+ },
+ "PRJ-0275": {
+  "id": "1474496318",
+  "hash": "45275dd8246a960c",
+  "url": "https://github.com/jeong-jihyun/webnovel-webtoon-ai-translation",
+  "docs": "done",
+  "time": "2026-11-27 22:53",
+  "result": "생성 https://github.com/jeong-jihyun/webnovel-webtoon-ai-translation"
+ },
+ "PRJ-0276": {
+  "id": "1474496445",
+  "hash": "5698c97eefdc0554",
+  "url": "https://github.com/jeong-jihyun/corporate-ai-policy-guide-consulting",
+  "docs": "done",
+  "time": "2026-11-27 22:53",
+  "result": "생성 https://github.com/jeong-jihyun/corporate-ai-policy-guide-consulting"
+ },
+ "PRJ-0277": {
+  "id": "1474496595",
+  "hash": "d214b7c7c1282d66",
+  "url": "https://github.com/jeong-jihyun/mcp-server-starter-kit",
+  "docs": "done",
+  "time": "2026-11-27 22:53",
+  "result": "생성 https://github.com/jeong-jihyun/mcp-server-starter-kit"
+ },
+ "PRJ-0278": {
+  "id": "1474496732",
+  "hash": "65a12ad48c9fe171",
+  "url": "https://github.com/jeong-jihyun/ai-agent-paid-membership-community",
+  "docs": "done",
+  "time": "2026-11-27 22:53",
+  "result": "생성 https://github.com/jeong-jihyun/ai-agent-paid-membership-community"
+ },
+ "PRJ-0279": {
+  "id": "1474496867",
+  "hash": "ff41e3b4f333dff3",
+  "url": "https://github.com/jeong-jihyun/synthetic-data-generation-sales",
+  "docs": "done",
+  "time": "2026-11-27 22:54",
+  "result": "생성 https://github.com/jeong-jihyun/synthetic-data-generation-sales"
+ },
+ "PRJ-0280": {
+  "id": "1474497012",
+  "hash": "f633fc64ae91d549",
+  "url": "https://github.com/jeong-jihyun/secondhand-price-auto-posting-tool",
+  "docs": "done",
+  "time": "2026-11-27 22:54",
+  "result": "생성 https://github.com/jeong-jihyun/secondhand-price-auto-posting-tool"
+ },
+ "PRJ-0281": {
+  "id": "1474497149",
+  "hash": "d4ad2d1a68e06717",
+  "url": "https://github.com/jeong-jihyun/ai-photo-restoration-colorization",
+  "docs": "done",
+  "time": "2026-11-27 22:54",
+  "result": "생성 https://github.com/jeong-jihyun/ai-photo-restoration-colorization"
+ },
+ "PRJ-0282": {
+  "id": "1474497267",
+  "hash": "f7f3e33d8913f77f",
+  "url": "https://github.com/jeong-jihyun/pet-ai-character-goods-custom",
+  "docs": "done",
+  "time": "2026-11-27 22:54",
+  "result": "생성 https://github.com/jeong-jihyun/pet-ai-character-goods-custom"
+ },
+ "PRJ-0283": {
+  "id": "1474497385",
+  "hash": "a861177a7c4ce6ec",
+  "url": "https://github.com/jeong-jihyun/youtube-comment-analysis-reply-tool",
+  "docs": "done",
+  "time": "2026-11-27 22:54",
+  "result": "생성 https://github.com/jeong-jihyun/youtube-comment-analysis-reply-tool"
+ },
+ "PRJ-0284": {
+  "id": "1474497512",
+  "hash": "3b5c112618e8f865",
+  "url": "https://github.com/jeong-jihyun/ai-podcast-auto-channel",
+  "docs": "done",
+  "time": "2026-11-27 22:54",
+  "result": "생성 https://github.com/jeong-jihyun/ai-podcast-auto-channel"
+ },
+ "PRJ-0285": {
+  "id": "1474497669",
+  "hash": "42d66e9a3b73a38f",
+  "url": "https://github.com/jeong-jihyun/shop-ai-product-recommendation-widget",
+  "docs": "done",
+  "time": "2026-11-27 22:54",
+  "result": "생성 https://github.com/jeong-jihyun/shop-ai-product-recommendation-widget"
+ },
+ "PRJ-0286": {
+  "id": "1474497800",
+  "hash": "2d8fed9bdd30d017",
+  "url": "https://github.com/jeong-jihyun/expert-knowledge-ai-clone-chatbot",
+  "docs": "done",
+  "time": "2026-11-27 22:54",
+  "result": "생성 https://github.com/jeong-jihyun/expert-knowledge-ai-clone-chatbot"
+ },
+ "PRJ-0287": {
+  "id": "1474497936",
+  "hash": "b81f26f3dc0c0ec8",
+  "url": "https://github.com/jeong-jihyun/multilingual-qr-menu-translation",
+  "docs": "done",
+  "time": "2026-11-27 22:55",
+  "result": "생성 https://github.com/jeong-jihyun/multilingual-qr-menu-translation"
+ },
+ "PRJ-0288": {
+  "id": "1474498045",
+  "hash": "e9ea17d4b64c1c35",
+  "url": "https://github.com/jeong-jihyun/realtor-listing-content-automation",
+  "docs": "done",
+  "time": "2026-11-27 22:55",
+  "result": "생성 https://github.com/jeong-jihyun/realtor-listing-content-automation"
+ },
+ "PRJ-0289": {
+  "id": "1474498163",
+  "hash": "9e2e73a8b940b00e",
+  "url": "https://github.com/jeong-jihyun/corporate-tax-filing-calendar-alert",
+  "docs": "done",
+  "time": "2026-11-27 22:55",
+  "result": "생성 https://github.com/jeong-jihyun/corporate-tax-filing-calendar-alert"
+ },
+ "PRJ-0290": {
+  "id": "1474498293",
+  "hash": "68d92e75253cb422",
+  "url": "https://github.com/jeong-jihyun/overseas-seller-settlement-fx-report",
+  "docs": "done",
+  "time": "2026-11-27 22:55",
+  "result": "생성 https://github.com/jeong-jihyun/overseas-seller-settlement-fx-report"
+ },
+ "PRJ-0291": {
+  "id": "1474498434",
+  "hash": "53bdf4462cad6192",
+  "url": "https://github.com/jeong-jihyun/sales-call-summary-coaching-saas",
+  "docs": "done",
+  "time": "2026-11-27 22:55",
+  "result": "생성 https://github.com/jeong-jihyun/sales-call-summary-coaching-saas"
+ },
+ "PRJ-0292": {
+  "id": "1474498563",
+  "hash": "ce40685c7eeaa036",
+  "url": "https://github.com/jeong-jihyun/trademark-similarity-precheck",
+  "docs": "done",
+  "time": "2026-11-27 22:55",
+  "result": "생성 https://github.com/jeong-jihyun/trademark-similarity-precheck"
+ },
+ "PRJ-0293": {
+  "id": "1474498690",
+  "hash": "08609fcd49efb590",
+  "url": "https://github.com/jeong-jihyun/product-mockup-scene-template-pack",
+  "docs": "done",
+  "time": "2026-11-27 22:55",
+  "result": "생성 https://github.com/jeong-jihyun/product-mockup-scene-template-pack"
+ },
+ "PRJ-0294": {
+  "id": "1474498831",
+  "hash": "e72ee548873bf7ea",
+  "url": "https://github.com/jeong-jihyun/creator-sponsorship-matching-platform",
+  "docs": "done",
+  "time": "2026-11-27 22:55",
+  "result": "생성 https://github.com/jeong-jihyun/creator-sponsorship-matching-platform"
+ },
+ "PRJ-0295": {
+  "id": "1474498961",
+  "hash": "d68bb27f2eb3b56e",
+  "url": "https://github.com/jeong-jihyun/academy-consultation-chatbot-build",
+  "docs": "done",
+  "time": "2026-11-27 22:55",
+  "result": "생성 https://github.com/jeong-jihyun/academy-consultation-chatbot-build"
+ },
+ "PRJ-0296": {
+  "id": "1474499088",
+  "hash": "22ea29ec0271e30c",
+  "url": "https://github.com/jeong-jihyun/ai-schedule-optimizer-assistant",
+  "docs": "done",
+  "time": "2026-11-27 22:56",
+  "result": "생성 https://github.com/jeong-jihyun/ai-schedule-optimizer-assistant"
+ },
+ "PRJ-0297": {
+  "id": "1474499253",
+  "hash": "853754bffbcf0bdd",
+  "url": "https://github.com/jeong-jihyun/esg-certification-document-agency",
+  "docs": "done",
+  "time": "2026-11-27 22:56",
+  "result": "생성 https://github.com/jeong-jihyun/esg-certification-document-agency"
+ },
+ "PRJ-0298": {
+  "id": "1474499395",
+  "hash": "f825f4386dffe34a",
+  "url": "https://github.com/jeong-jihyun/smarthome-automation-setup-agency",
+  "docs": "done",
+  "time": "2026-11-27 22:56",
+  "result": "생성 https://github.com/jeong-jihyun/smarthome-automation-setup-agency"
+ },
+ "PRJ-0299": {
+  "id": "1474499539",
+  "hash": "c06d7fb1958d5a64",
+  "url": "https://github.com/jeong-jihyun/ebook-multilingual-translation-publishing",
+  "docs": "done",
+  "time": "2026-11-27 22:56",
+  "result": "생성 https://github.com/jeong-jihyun/ebook-multilingual-translation-publishing"
+ },
+ "PRJ-0300": {
+  "id": "1474499687",
+  "hash": "6f3d99fdc22a3fa2",
+  "url": "https://github.com/jeong-jihyun/churn-defense-retention-messaging",
+  "docs": "done",
+  "time": "2026-11-27 22:56",
+  "result": "생성 https://github.com/jeong-jihyun/churn-defense-retention-messaging"
+ },
+ "PRJ-0301": {
+  "id": "1474499820",
+  "hash": "4c1960ff471996cf",
+  "url": "https://github.com/jeong-jihyun/smb-ai-adoption-roadmap-consulting",
+  "docs": "done",
+  "time": "2026-11-27 22:56",
+  "result": "생성 https://github.com/jeong-jihyun/smb-ai-adoption-roadmap-consulting"
+ },
+ "PRJ-0302": {
+  "id": "1474499945",
+  "hash": "8bf67a1b5618c6e3",
+  "url": "https://github.com/jeong-jihyun/ai-search-friendly-site-structure",
+  "docs": "done",
+  "time": "2026-11-27 22:56",
+  "result": "생성 https://github.com/jeong-jihyun/ai-search-friendly-site-structure"
+ },
+ "PRJ-0303": {
+  "id": "1474500086",
+  "hash": "52fa7ddd0806fba8",
+  "url": "https://github.com/jeong-jihyun/ai-content-copyright-precheck",
+  "docs": "done",
+  "time": "2026-11-27 22:56",
+  "result": "생성 https://github.com/jeong-jihyun/ai-content-copyright-precheck"
+ },
+ "PRJ-0304": {
+  "id": "1474500235",
+  "hash": "6750519fa49209a2",
+  "url": "https://github.com/jeong-jihyun/ai-generated-media-detection-api",
+  "docs": "done",
+  "time": "2026-11-27 22:57",
+  "result": "생성 https://github.com/jeong-jihyun/ai-generated-media-detection-api"
+ },
+ "PRJ-0305": {
+  "id": "1474500348",
+  "hash": "ff0a9fa07ea8f071",
+  "url": "https://github.com/jeong-jihyun/legal-notice-complaint-draft-service",
+  "docs": "done",
+  "time": "2026-11-27 22:57",
+  "result": "생성 https://github.com/jeong-jihyun/legal-notice-complaint-draft-service"
+ },
+ "PRJ-0306": {
+  "id": "1474500492",
+  "hash": "63986576abfe2a67",
+  "url": "https://github.com/jeong-jihyun/course-chapter-quiz-generator",
+  "docs": "done",
+  "time": "2026-11-27 22:57",
+  "result": "생성 https://github.com/jeong-jihyun/course-chapter-quiz-generator"
+ },
+ "PRJ-0307": {
+  "id": "1474500638",
+  "hash": "750c2df8691c1d60",
+  "url": "https://github.com/jeong-jihyun/ev-charger-status-route-app",
+  "docs": "done",
+  "time": "2026-11-27 22:57",
+  "result": "생성 https://github.com/jeong-jihyun/ev-charger-status-route-app"
+ },
+ "PRJ-0308": {
+  "id": "1474500772",
+  "hash": "a4745c2009955a88",
+  "url": "https://github.com/jeong-jihyun/manufacturing-defect-image-inspection",
+  "docs": "done",
+  "time": "2026-11-27 22:57",
+  "result": "생성 https://github.com/jeong-jihyun/manufacturing-defect-image-inspection"
+ },
+ "PRJ-0309": {
+  "id": "1474500897",
+  "hash": "fdef0fde2ce7b473",
+  "url": "https://github.com/jeong-jihyun/clinic-blog-sns-content-agency",
+  "docs": "done",
+  "time": "2026-11-27 22:57",
+  "result": "생성 https://github.com/jeong-jihyun/clinic-blog-sns-content-agency"
+ },
+ "PRJ-0310": {
+  "id": "1474501027",
+  "hash": "ee738b75b24aac1e",
+  "url": "https://github.com/jeong-jihyun/blog-post-seo-refresh-service",
+  "docs": "done",
+  "time": "2026-11-27 22:57",
+  "result": "생성 https://github.com/jeong-jihyun/blog-post-seo-refresh-service"
+ },
+ "PRJ-0311": {
+  "id": "1474501155",
+  "hash": "76c985b0c8433994",
+  "url": "https://github.com/jeong-jihyun/chatbot-security-prompt-attack-test",
+  "docs": "done",
+  "time": "2026-11-27 22:57",
+  "result": "생성 https://github.com/jeong-jihyun/chatbot-security-prompt-attack-test"
+ },
+ "PRJ-0312": {
+  "id": "1474501294",
+  "hash": "88387e60c614026e",
+  "url": "https://github.com/jeong-jihyun/product-demo-video-saas",
+  "docs": "done",
+  "time": "2026-11-27 22:57",
+  "result": "생성 https://github.com/jeong-jihyun/product-demo-video-saas"
+ },
+ "PRJ-0313": {
+  "id": "1474501432",
+  "hash": "c1f03b1bd251884d",
+  "url": "https://github.com/jeong-jihyun/shortform-trend-report-subscription",
+  "docs": "done",
+  "time": "2026-11-27 22:58",
+  "result": "생성 https://github.com/jeong-jihyun/shortform-trend-report-subscription"
+ },
+ "PRJ-0314": {
+  "id": "1474501548",
+  "hash": "dd1443b50de560e2",
+  "url": "https://github.com/jeong-jihyun/coding-agent-code-migration-refactor",
+  "docs": "done",
+  "time": "2026-11-27 22:58",
+  "result": "생성 https://github.com/jeong-jihyun/coding-agent-code-migration-refactor"
+ },
+ "PRJ-0315": {
+  "id": "1474501664",
+  "hash": "6d916690cf1bc5fe",
+  "url": "https://github.com/jeong-jihyun/game-npc-voice-asset-sales",
+  "docs": "done",
+  "time": "2026-11-27 22:58",
+  "result": "생성 https://github.com/jeong-jihyun/game-npc-voice-asset-sales"
+ },
+ "PRJ-0316": {
+  "id": "1474501800",
+  "hash": "273c66a40154aad2",
+  "url": "https://github.com/jeong-jihyun/customs-shipping-cost-calculator",
+  "docs": "done",
+  "time": "2026-11-27 22:58",
+  "result": "생성 https://github.com/jeong-jihyun/customs-shipping-cost-calculator"
+ },
+ "PRJ-0317": {
+  "id": "1474501905",
+  "hash": "654577ce42b345c8",
+  "url": "https://github.com/jeong-jihyun/freelancer-contract-settlement-tool",
+  "docs": "done",
+  "time": "2026-11-27 22:58",
+  "result": "생성 https://github.com/jeong-jihyun/freelancer-contract-settlement-tool"
+ },
+ "PRJ-0318": {
+  "id": "1474502041",
+  "hash": "cb644167e7d7fdd2",
+  "url": "https://github.com/jeong-jihyun/rent-collection-management-automation",
+  "docs": "done",
+  "time": "2026-11-27 22:58",
+  "result": "생성 https://github.com/jeong-jihyun/rent-collection-management-automation"
+ },
+ "PRJ-0319": {
+  "id": "1474502162",
+  "hash": "5f7ec16589c812e4",
+  "url": "https://github.com/jeong-jihyun/local-audio-guide-production",
+  "docs": "done",
+  "time": "2026-11-27 22:58",
+  "result": "생성 https://github.com/jeong-jihyun/local-audio-guide-production"
+ },
+ "PRJ-0320": {
+  "id": "1474502290",
+  "hash": "94dda8209bdbfdb5",
+  "url": "https://github.com/jeong-jihyun/public-sector-ai-civil-service-license",
+  "docs": "done",
+  "time": "2026-11-27 22:58",
+  "result": "생성 https://github.com/jeong-jihyun/public-sector-ai-civil-service-license"
+ },
+ "PRJ-0321": {
+  "id": "1474502437",
+  "hash": "11317e82f5850d56",
+  "url": "https://github.com/jeong-jihyun/telegram-miniapp-stars-paid-features",
+  "docs": "done",
+  "time": "2026-11-27 22:59",
+  "result": "생성 https://github.com/jeong-jihyun/telegram-miniapp-stars-paid-features"
+ },
+ "PRJ-0322": {
+  "id": "1474502576",
+  "hash": "df8d67e31bd827e6",
+  "url": "https://github.com/jeong-jihyun/google-workspace-addon-subscription",
+  "docs": "done",
+  "time": "2026-11-27 22:59",
+  "result": "생성 https://github.com/jeong-jihyun/google-workspace-addon-subscription"
+ },
+ "PRJ-0323": {
+  "id": "1474502727",
+  "hash": "ad66b10930d3ec7d",
+  "url": "https://github.com/jeong-jihyun/og-image-generator-api",
+  "docs": "done",
+  "time": "2026-11-27 22:59",
+  "result": "생성 https://github.com/jeong-jihyun/og-image-generator-api"
+ },
+ "PRJ-0324": {
+  "id": "1474502876",
+  "hash": "080390fea6a42ba2",
+  "url": "https://github.com/jeong-jihyun/webhook-relay-retry-service",
+  "docs": "done",
+  "time": "2026-11-27 22:59",
+  "result": "생성 https://github.com/jeong-jihyun/webhook-relay-retry-service"
+ },
+ "PRJ-0325": {
+  "id": "1474503020",
+  "hash": "33c10bcd7e3d9221",
+  "url": "https://github.com/jeong-jihyun/stripe-app-revenue-insight",
+  "docs": "done",
+  "time": "2026-11-27 22:59",
+  "result": "생성 https://github.com/jeong-jihyun/stripe-app-revenue-insight"
+ },
+ "PRJ-0326": {
+  "id": "1474503148",
+  "hash": "b6038df2a03c311a",
+  "url": "https://github.com/jeong-jihyun/discord-premium-app-subscription",
+  "docs": "done",
+  "time": "2026-11-27 22:59",
+  "result": "생성 https://github.com/jeong-jihyun/discord-premium-app-subscription"
+ },
+ "PRJ-0327": {
+  "id": "1474503254",
+  "hash": "1d30e5c8b11abb74",
+  "url": "https://github.com/jeong-jihyun/github-marketplace-paid-app",
+  "docs": "done",
+  "time": "2026-11-27 22:59",
+  "result": "생성 https://github.com/jeong-jihyun/github-marketplace-paid-app"
+ },
+ "PRJ-0328": {
+  "id": "1474503364",
+  "hash": "5874668cf5d49c1b",
+  "url": "https://github.com/jeong-jihyun/framer-template-plugin-sales",
+  "docs": "done",
+  "time": "2026-11-27 22:59",
+  "result": "생성 https://github.com/jeong-jihyun/framer-template-plugin-sales"
+ },
+ "PRJ-0329": {
+  "id": "1474503485",
+  "hash": "dcdac852ba910d6b",
+  "url": "https://github.com/jeong-jihyun/canva-app-development-monetization",
+  "docs": "done",
+  "time": "2026-11-27 22:59",
+  "result": "생성 https://github.com/jeong-jihyun/canva-app-development-monetization"
+ },
+ "PRJ-0330": {
+  "id": "1474503611",
+  "hash": "7527a350308bda45",
+  "url": "https://github.com/jeong-jihyun/ms-marketplace-teams-saas-app",
+  "docs": "done",
+  "time": "2026-11-27 23:00",
+  "result": "생성 https://github.com/jeong-jihyun/ms-marketplace-teams-saas-app"
+ },
+ "PRJ-0331": {
+  "id": "1474503742",
+  "hash": "30264d2c3541fa8f",
+  "url": "https://github.com/jeong-jihyun/atlassian-marketplace-forge-app",
+  "docs": "done",
+  "time": "2026-11-27 23:00",
+  "result": "생성 https://github.com/jeong-jihyun/atlassian-marketplace-forge-app"
+ },
+ "PRJ-0332": {
+  "id": "1474503870",
+  "hash": "c953dcb5ad2a9c46",
+  "url": "https://github.com/jeong-jihyun/wix-app-market-app-sales",
+  "docs": "done",
+  "time": "2026-11-27 23:00",
+  "result": "생성 https://github.com/jeong-jihyun/wix-app-market-app-sales"
+ },
+ "PRJ-0333": {
+  "id": "1474503979",
+  "hash": "574d9ae8ff37594b",
+  "url": "https://github.com/jeong-jihyun/hubspot-marketplace-integration-app",
+  "docs": "done",
+  "time": "2026-11-27 23:00",
+  "result": "생성 https://github.com/jeong-jihyun/hubspot-marketplace-integration-app"
+ },
+ "PRJ-0334": {
+  "id": "1474504113",
+  "hash": "6b997a8259d66946",
+  "url": "https://github.com/jeong-jihyun/microsoft-store-windows-utility-app",
+  "docs": "done",
+  "time": "2026-11-27 23:00",
+  "result": "생성 https://github.com/jeong-jihyun/microsoft-store-windows-utility-app"
+ },
+ "PRJ-0335": {
+  "id": "1474504266",
+  "hash": "01e9209c71900743",
+  "url": "https://github.com/jeong-jihyun/webflow-app-marketplace-sales",
+  "docs": "done",
+  "time": "2026-11-27 23:00",
+  "result": "생성 https://github.com/jeong-jihyun/webflow-app-marketplace-sales"
+ },
+ "PRJ-0336": {
+  "id": "1474504380",
+  "hash": "0e7dc5eaf3cdb1e3",
+  "url": "https://github.com/jeong-jihyun/cafe24-appstore-merchant-app",
+  "docs": "done",
+  "time": "2026-11-27 23:00",
+  "result": "생성 https://github.com/jeong-jihyun/cafe24-appstore-merchant-app"
+ },
+ "PRJ-0337": {
+  "id": "1474504502",
+  "hash": "b6f27f2e5d5333ff",
+  "url": "https://github.com/jeong-jihyun/bubble-marketplace-plugin-sales",
+  "docs": "done",
+  "time": "2026-11-27 23:00",
+  "result": "생성 https://github.com/jeong-jihyun/bubble-marketplace-plugin-sales"
+ },
+ "PRJ-0338": {
+  "id": "1474504633",
+  "hash": "6368b529616a2a6d",
+  "url": "https://github.com/jeong-jihyun/zendesk-marketplace-paid-app",
+  "docs": "done",
+  "time": "2026-11-27 23:01",
+  "result": "생성 https://github.com/jeong-jihyun/zendesk-marketplace-paid-app"
+ },
+ "PRJ-0339": {
+  "id": "1474504756",
+  "hash": "57673e7f5d90e12b",
+  "url": "https://github.com/jeong-jihyun/monday-marketplace-revshare-app",
+  "docs": "done",
+  "time": "2026-11-27 23:01",
+  "result": "생성 https://github.com/jeong-jihyun/monday-marketplace-revshare-app"
+ },
+ "PRJ-0340": {
+  "id": "1474504903",
+  "hash": "8a5ed6bd16e6e50b",
+  "url": "https://github.com/jeong-jihyun/adobe-express-addon-sales",
+  "docs": "done",
+  "time": "2026-11-27 23:01",
+  "result": "생성 https://github.com/jeong-jihyun/adobe-express-addon-sales"
+ },
+ "PRJ-0341": {
+  "id": "1474505047",
+  "hash": "9cff7fda61a99ae7",
+  "url": "https://github.com/jeong-jihyun/browser-local-file-converter-wasm",
+  "docs": "done",
+  "time": "2026-11-27 23:01",
+  "result": "생성 https://github.com/jeong-jihyun/browser-local-file-converter-wasm"
+ },
+ "PRJ-0342": {
+  "id": "1474505194",
+  "hash": "e223d21e7c5ced8d",
+  "url": "https://github.com/jeong-jihyun/sheet-to-json-api-service",
+  "docs": "done",
+  "time": "2026-11-27 23:01",
+  "result": "생성 https://github.com/jeong-jihyun/sheet-to-json-api-service"
+ },
+ "PRJ-0343": {
+  "id": "1474505336",
+  "hash": "c554537932a2959f",
+  "url": "https://github.com/jeong-jihyun/notion-to-website-hosting",
+  "docs": "done",
+  "time": "2026-11-27 23:01",
+  "result": "생성 https://github.com/jeong-jihyun/notion-to-website-hosting"
+ },
+ "PRJ-0344": {
+  "id": "1474505458",
+  "hash": "506debfc9fd71bbe",
+  "url": "https://github.com/jeong-jihyun/ai-chart-embed-widget",
+  "docs": "done",
+  "time": "2026-11-27 23:01",
+  "result": "생성 https://github.com/jeong-jihyun/ai-chart-embed-widget"
+ },
+ "PRJ-0345": {
+  "id": "1474505597",
+  "hash": "3b37db7d76b69ef3",
+  "url": "https://github.com/jeong-jihyun/web-vitals-ai-audit-report",
+  "docs": "done",
+  "time": "2026-11-27 23:01",
+  "result": "생성 https://github.com/jeong-jihyun/web-vitals-ai-audit-report"
+ },
+ "PRJ-0346": {
+  "id": "1474505726",
+  "hash": "e514e60be5b6e892",
+  "url": "https://github.com/jeong-jihyun/miro-marketplace-paid-app",
+  "docs": "done",
+  "time": "2026-11-27 23:02",
+  "result": "생성 https://github.com/jeong-jihyun/miro-marketplace-paid-app"
+ },
+ "PRJ-0347": {
+  "id": "1474505844",
+  "hash": "14af0656f6ac155e",
+  "url": "https://github.com/jeong-jihyun/roblox-creator-store-asset-plugin",
+  "docs": "done",
+  "time": "2026-11-27 23:02",
+  "result": "생성 https://github.com/jeong-jihyun/roblox-creator-store-asset-plugin"
+ },
+ "PRJ-0348": {
+  "id": "1474505976",
+  "hash": "5e573e451cdd12ef",
+  "url": "https://github.com/jeong-jihyun/jetbrains-marketplace-paid-plugin",
+  "docs": "done",
+  "time": "2026-11-27 23:02",
+  "result": "생성 https://github.com/jeong-jihyun/jetbrains-marketplace-paid-plugin"
+ },
+ "PRJ-0349": {
+  "id": "1474506090",
+  "hash": "6b54fe3e24a38cf2",
+  "url": "https://github.com/jeong-jihyun/freshworks-paid-apps-program",
+  "docs": "done",
+  "time": "2026-11-27 23:02",
+  "result": "생성 https://github.com/jeong-jihyun/freshworks-paid-apps-program"
+ },
+ "PRJ-0350": {
+  "id": "1474506194",
+  "hash": "69defad0382c095e",
+  "url": "https://github.com/jeong-jihyun/twitch-extension-bits-monetization",
+  "docs": "done",
+  "time": "2026-11-27 23:02",
+  "result": "생성 https://github.com/jeong-jihyun/twitch-extension-bits-monetization"
+ },
+ "PRJ-0351": {
+  "id": "1474506322",
+  "hash": "2071545b01dcede4",
+  "url": "https://github.com/jeong-jihyun/whop-app-store-revenue-share-app",
+  "docs": "done",
+  "time": "2026-11-27 23:02",
+  "result": "생성 https://github.com/jeong-jihyun/whop-app-store-revenue-share-app"
+ },
+ "PRJ-0352": {
+  "id": "1474506432",
+  "hash": "562833d9088a35f9",
+  "url": "https://github.com/jeong-jihyun/trello-power-up-paid-features",
+  "docs": "done",
+  "time": "2026-11-27 23:02",
+  "result": "생성 https://github.com/jeong-jihyun/trello-power-up-paid-features"
+ },
+ "PRJ-0353": {
+  "id": "1474506567",
+  "hash": "f4a9f27bc0741b3d",
+  "url": "https://github.com/jeong-jihyun/bigcommerce-unified-billing-app",
+  "docs": "done",
+  "time": "2026-11-27 23:02",
+  "result": "생성 https://github.com/jeong-jihyun/bigcommerce-unified-billing-app"
+ },
+ "PRJ-0354": {
+  "id": "1474506708",
+  "hash": "0024e7c65c9730ea",
+  "url": "https://github.com/jeong-jihyun/xero-api-accounting-sync-app",
+  "docs": "done",
+  "time": "2026-11-27 23:02",
+  "result": "생성 https://github.com/jeong-jihyun/xero-api-accounting-sync-app"
+ },
+ "PRJ-0355": {
+  "id": "1474506843",
+  "hash": "2518adf55d66d570",
+  "url": "https://github.com/jeong-jihyun/apps-in-toss-miniapp-ads",
+  "docs": "done",
+  "time": "2026-11-27 23:03",
+  "result": "생성 https://github.com/jeong-jihyun/apps-in-toss-miniapp-ads"
+ },
+ "PRJ-0356": {
+  "id": "1474506986",
+  "hash": "00a38ce977b06048",
+  "url": "https://github.com/jeong-jihyun/feedback-roadmap-board-ai",
+  "docs": "done",
+  "time": "2026-11-27 23:03",
+  "result": "생성 https://github.com/jeong-jihyun/feedback-roadmap-board-ai"
+ },
+ "PRJ-0357": {
+  "id": "1474507126",
+  "hash": "08c7522f32f26314",
+  "url": "https://github.com/jeong-jihyun/privacy-policy-cookie-banner-kr",
+  "docs": "done",
+  "time": "2026-11-27 23:03",
+  "result": "생성 https://github.com/jeong-jihyun/privacy-policy-cookie-banner-kr"
+ },
+ "PRJ-0358": {
+  "id": "1474507258",
+  "hash": "d79c1c83205f4332",
+  "url": "https://github.com/jeong-jihyun/mock-api-server-service",
+  "docs": "done",
+  "time": "2026-11-27 23:03",
+  "result": "생성 https://github.com/jeong-jihyun/mock-api-server-service"
+ },
+ "PRJ-0359": {
+  "id": "1474507366",
+  "hash": "b42ff1e7b3aad1d4",
+  "url": "https://github.com/jeong-jihyun/html-to-pdf-api-service",
+  "docs": "done",
+  "time": "2026-11-27 23:03",
+  "result": "생성 https://github.com/jeong-jihyun/html-to-pdf-api-service"
+ },
+ "PRJ-0360": {
+  "id": "1474507480",
+  "hash": "f0818358ff484d7a",
+  "url": "https://github.com/jeong-jihyun/railway-template-kickback-oss",
+  "docs": "done",
+  "time": "2026-11-27 23:03",
+  "result": "생성 https://github.com/jeong-jihyun/railway-template-kickback-oss"
+ },
+ "PRJ-0361": {
+  "id": "1474507608",
+  "hash": "60f793ebac04f098",
+  "url": "https://github.com/jeong-jihyun/naver-commerce-solution-market-app",
+  "docs": "done",
+  "time": "2026-11-27 23:03",
+  "result": "생성 https://github.com/jeong-jihyun/naver-commerce-solution-market-app"
+ },
+ "PRJ-0362": {
+  "id": "1474507713",
+  "hash": "814783387b885bba",
+  "url": "https://github.com/jeong-jihyun/zoho-marketplace-paid-extension",
+  "docs": "done",
+  "time": "2026-11-27 23:03",
+  "result": "생성 https://github.com/jeong-jihyun/zoho-marketplace-paid-extension"
+ },
+ "PRJ-0363": {
+  "id": "1474507837",
+  "hash": "bf410386be2cda4f",
+  "url": "https://github.com/jeong-jihyun/itchio-html5-minigame-sales",
+  "docs": "done",
+  "time": "2026-11-27 23:03",
+  "result": "생성 https://github.com/jeong-jihyun/itchio-html5-minigame-sales"
+ },
+ "PRJ-0364": {
+  "id": "1474507953",
+  "hash": "eea00f3c8760e3c2",
+  "url": "https://github.com/jeong-jihyun/home-assistant-dashboard-blueprint-pack",
+  "docs": "done",
+  "time": "2026-11-27 23:04",
+  "result": "생성 https://github.com/jeong-jihyun/home-assistant-dashboard-blueprint-pack"
+ },
+ "PRJ-0365": {
+  "id": "1474508082",
+  "hash": "57a625bdc0140653",
+  "url": "https://github.com/jeong-jihyun/stream-overlay-alert-widget-pack",
+  "docs": "done",
+  "time": "2026-11-27 23:04",
+  "result": "생성 https://github.com/jeong-jihyun/stream-overlay-alert-widget-pack"
+ },
+ "PRJ-0366": {
+  "id": "1474508190",
+  "hash": "c7f4e1244aab6628",
+  "url": "https://github.com/jeong-jihyun/imweb-appstore-merchant-app",
+  "docs": "done",
+  "time": "2026-11-27 23:04",
+  "result": "생성 https://github.com/jeong-jihyun/imweb-appstore-merchant-app"
+ },
+ "PRJ-0367": {
+  "id": "1474508312",
+  "hash": "4649d16e66c63a5f",
+  "url": "https://github.com/jeong-jihyun/pipedrive-marketplace-crm-app",
+  "docs": "done",
+  "time": "2026-11-27 23:04",
+  "result": "생성 https://github.com/jeong-jihyun/pipedrive-marketplace-crm-app"
+ },
+ "PRJ-0368": {
+  "id": "1474508423",
+  "hash": "c881b52e463e15ab",
+  "url": "https://github.com/jeong-jihyun/fortnite-uefn-island-engagement-payout",
+  "docs": "done",
+  "time": "2026-11-27 23:04",
+  "result": "생성 https://github.com/jeong-jihyun/fortnite-uefn-island-engagement-payout"
+ },
+ "PRJ-0369": {
+  "id": "1474508540",
+  "hash": "0505450180a38f01",
+  "url": "https://github.com/jeong-jihyun/oss-bounty-ai-assisted-hunting",
+  "docs": "done",
+  "time": "2026-11-27 23:04",
+  "result": "생성 https://github.com/jeong-jihyun/oss-bounty-ai-assisted-hunting"
+ },
+ "PRJ-0370": {
+  "id": "1474508659",
+  "hash": "dd80eea345bc33b4",
+  "url": "https://github.com/jeong-jihyun/clover-app-market-pos-app",
+  "docs": "done",
+  "time": "2026-11-27 23:04",
+  "result": "생성 https://github.com/jeong-jihyun/clover-app-market-pos-app"
+ },
+ "PRJ-0371": {
+  "id": "1474508775",
+  "hash": "46c514962d1f0350",
+  "url": "https://github.com/jeong-jihyun/zoom-marketplace-paid-app",
+  "docs": "done",
+  "time": "2026-11-27 23:04",
+  "result": "생성 https://github.com/jeong-jihyun/zoom-marketplace-paid-app"
+ },
+ "PRJ-0372": {
+  "id": "1474508910",
+  "hash": "29d04274b95f98c1",
+  "url": "https://github.com/jeong-jihyun/aws-marketplace-ai-agent-listing",
+  "docs": "done",
+  "time": "2026-11-27 23:04",
+  "result": "생성 https://github.com/jeong-jihyun/aws-marketplace-ai-agent-listing"
+ },
+ "PRJ-0373": {
+  "id": "1474509041",
+  "hash": "4abb115e3c6a6212",
+  "url": "https://github.com/jeong-jihyun/apify-store-actor-pay-per-event",
+  "docs": "done",
+  "time": "2026-11-27 23:05",
+  "result": "생성 https://github.com/jeong-jihyun/apify-store-actor-pay-per-event"
+ },
+ "PRJ-0374": {
+  "id": "1474509190",
+  "hash": "4d6ae83c4ed19dd5",
+  "url": "https://github.com/jeong-jihyun/superhive-blender-addon-sales",
+  "docs": "done",
+  "time": "2026-11-27 23:05",
+  "result": "생성 https://github.com/jeong-jihyun/superhive-blender-addon-sales"
+ },
+ "PRJ-0375": {
+  "id": "1474509311",
+  "hash": "29fd64e7bead11c1",
+  "url": "https://github.com/jeong-jihyun/shopify-theme-store-theme-sales",
+  "docs": "done",
+  "time": "2026-11-27 23:05",
+  "result": "생성 https://github.com/jeong-jihyun/shopify-theme-store-theme-sales"
+ },
+ "PRJ-0376": {
+  "id": "1474509432",
+  "hash": "ba7f110a74b982ce",
+  "url": "https://github.com/jeong-jihyun/adobe-commerce-marketplace-extension",
+  "docs": "done",
+  "time": "2026-11-27 23:05",
+  "result": "생성 https://github.com/jeong-jihyun/adobe-commerce-marketplace-extension"
+ },
+ "PRJ-0377": {
+  "id": "1474509575",
+  "hash": "9232f11819d2dd94",
+  "url": "https://github.com/jeong-jihyun/power-bi-custom-visual-appsource",
+  "docs": "done",
+  "time": "2026-11-27 23:05",
+  "result": "생성 https://github.com/jeong-jihyun/power-bi-custom-visual-appsource"
+ },
+ "PRJ-0378": {
+  "id": "1474509724",
+  "hash": "4fce1582763e315f",
+  "url": "https://github.com/jeong-jihyun/grafana-marketplace-paid-plugin",
+  "docs": "done",
+  "time": "2026-11-27 23:05",
+  "result": "생성 https://github.com/jeong-jihyun/grafana-marketplace-paid-plugin"
+ },
+ "PRJ-0379": {
+  "id": "1474509865",
+  "hash": "b55bbb72486bda37",
+  "url": "https://github.com/jeong-jihyun/moodle-marketplace-ai-plugin",
+  "docs": "done",
+  "time": "2026-11-27 23:05",
+  "result": "생성 https://github.com/jeong-jihyun/moodle-marketplace-ai-plugin"
+ },
+ "PRJ-0380": {
+  "id": "1474509994",
+  "hash": "e4421352d8542d7d",
+  "url": "https://github.com/jeong-jihyun/fab-unreal-editor-plugin-sales",
+  "docs": "done",
+  "time": "2026-11-27 23:05",
+  "result": "생성 https://github.com/jeong-jihyun/fab-unreal-editor-plugin-sales"
+ },
+ "PRJ-0381": {
+  "id": "1474510094",
+  "hash": "8f47da3389b56520",
+  "url": "https://github.com/jeong-jihyun/odoo-apps-paid-module-sales",
+  "docs": "done",
+  "time": "2026-11-27 23:05",
+  "result": "생성 https://github.com/jeong-jihyun/odoo-apps-paid-module-sales"
+ },
+ "PRJ-0382": {
+  "id": "1474510220",
+  "hash": "c76598c66d5a7d4f",
+  "url": "https://github.com/jeong-jihyun/sketchup-extension-warehouse-paid-extension",
+  "docs": "done",
+  "time": "2026-11-27 23:06",
+  "result": "생성 https://github.com/jeong-jihyun/sketchup-extension-warehouse-paid-extension"
+ },
+ "PRJ-0383": {
+  "id": "1474510340",
+  "hash": "e2cd816e732c3e6c",
+  "url": "https://github.com/jeong-jihyun/unity-asset-store-editor-tool-sales",
+  "docs": "done",
+  "time": "2026-11-27 23:06",
+  "result": "생성 https://github.com/jeong-jihyun/unity-asset-store-editor-tool-sales"
+ },
+ "PRJ-0384": {
+  "id": "1474510487",
+  "hash": "90aaaaed4c8166bb",
+  "url": "https://github.com/jeong-jihyun/vercel-marketplace-native-integration-product",
+  "docs": "done",
+  "time": "2026-11-27 23:06",
+  "result": "생성 https://github.com/jeong-jihyun/vercel-marketplace-native-integration-product"
+ },
+ "PRJ-0385": {
+  "id": "1474510607",
+  "hash": "22866b30cb09b12d",
+  "url": "https://github.com/jeong-jihyun/square-app-marketplace-seller-app",
+  "docs": "done",
+  "time": "2026-11-27 23:06",
+  "result": "생성 https://github.com/jeong-jihyun/square-app-marketplace-seller-app"
+ },
+ "PRJ-0386": {
+  "id": "1474510705",
+  "hash": "a1a2b042cd7758ed",
+  "url": "https://github.com/jeong-jihyun/shopware-store-paid-extension-sales",
+  "docs": "done",
+  "time": "2026-11-27 23:06",
+  "result": "생성 https://github.com/jeong-jihyun/shopware-store-paid-extension-sales"
+ },
+ "PRJ-0387": {
+  "id": "1474510843",
+  "hash": "7f36bdc89e798c11",
+  "url": "https://github.com/jeong-jihyun/prestashop-addons-module-sales",
+  "docs": "done",
+  "time": "2026-11-27 23:06",
+  "result": "생성 https://github.com/jeong-jihyun/prestashop-addons-module-sales"
+ },
+ "PRJ-0388": {
+  "id": "1474510970",
+  "hash": "4b2026e673bc2c09",
+  "url": "https://github.com/jeong-jihyun/bitrix24-market-crm-dedupe-app",
+  "docs": "done",
+  "time": "2026-11-27 23:06",
+  "result": "생성 https://github.com/jeong-jihyun/bitrix24-market-crm-dedupe-app"
+ },
+ "PRJ-0389": {
+  "id": "1474511082",
+  "hash": "3d58bce5e7bbe2c2",
+  "url": "https://github.com/jeong-jihyun/ecwid-app-market-restock-alert-app",
+  "docs": "done",
+  "time": "2026-11-27 23:06",
+  "result": "생성 https://github.com/jeong-jihyun/ecwid-app-market-restock-alert-app"
+ },
+ "PRJ-0390": {
+  "id": "1474511206",
+  "hash": "7d4d8db21cad6e2c",
+  "url": "https://github.com/jeong-jihyun/highlevel-marketplace-usage-billing-app",
+  "docs": "done",
+  "time": "2026-11-27 23:07",
+  "result": "생성 https://github.com/jeong-jihyun/highlevel-marketplace-usage-billing-app"
+ },
+ "PRJ-0391": {
+  "id": "1474511305",
+  "hash": "108dd1fb8ecfd5b7",
+  "url": "https://github.com/jeong-jihyun/livechat-marketplace-csat-sentiment-app",
+  "docs": "done",
+  "time": "2026-11-27 23:07",
+  "result": "생성 https://github.com/jeong-jihyun/livechat-marketplace-csat-sentiment-app"
+ },
+ "PRJ-0392": {
+  "id": "1474511439",
+  "hash": "d4f3d55bce823315",
+  "url": "https://github.com/jeong-jihyun/salla-app-store-subscription-order-app",
+  "docs": "done",
+  "time": "2026-11-27 23:07",
+  "result": "생성 https://github.com/jeong-jihyun/salla-app-store-subscription-order-app"
+ },
+ "PRJ-0393": {
+  "id": "1474511573",
+  "hash": "db035b9db85c2988",
+  "url": "https://github.com/jeong-jihyun/event-runsheet-generator",
+  "docs": "done",
+  "time": "2026-11-27 23:07",
+  "result": "생성 https://github.com/jeong-jihyun/event-runsheet-generator"
  },
  "PRJ-0394": {
-  "time": "2026-11-27 22:00",
+  "time": "2026-11-27 23:07",
   "result": "저장소 이름 중복(행 262과 같음) - 이름을 바꿔 주세요"
+ },
+ "PRJ-0395": {
+  "id": "1474511693",
+  "hash": "631314af9cacd1d4",
+  "url": "https://github.com/jeong-jihyun/blog-title-readability-checker",
+  "docs": "done",
+  "time": "2026-11-27 23:07",
+  "result": "생성 https://github.com/jeong-jihyun/blog-title-readability-checker"
+ },
+ "PRJ-0396": {
+  "id": "1474511868",
+  "hash": "e93801909a9ac734",
+  "url": "https://github.com/jeong-jihyun/used-car-checklist-cost-app",
+  "docs": "done",
+  "time": "2026-11-27 23:07",
+  "result": "생성 https://github.com/jeong-jihyun/used-car-checklist-cost-app"
+ },
+ "PRJ-0397": {
+  "id": "1474511990",
+  "hash": "4e68940c5d57e118",
+  "url": "https://github.com/jeong-jihyun/reading-log-quote-notes",
+  "docs": "done",
+  "time": "2026-11-27 23:07",
+  "result": "생성 https://github.com/jeong-jihyun/reading-log-quote-notes"
+ },
+ "PRJ-0398": {
+  "id": "1474512094",
+  "hash": "d13e33391459fefb",
+  "url": "https://github.com/jeong-jihyun/class-pass-balance-tracker",
+  "docs": "done",
+  "time": "2026-11-27 23:07",
+  "result": "생성 https://github.com/jeong-jihyun/class-pass-balance-tracker"
+ },
+ "PRJ-0399": {
+  "id": "1474512226",
+  "hash": "101ed6d79f046647",
+  "url": "https://github.com/jeong-jihyun/lease-expiry-reminder-calendar",
+  "docs": "done",
+  "time": "2026-11-27 23:07",
+  "result": "생성 https://github.com/jeong-jihyun/lease-expiry-reminder-calendar"
+ },
+ "PRJ-0400": {
+  "id": "1474512347",
+  "hash": "b85ac7c7065fd1a0",
+  "url": "https://github.com/jeong-jihyun/podcast-show-notes-organizer",
+  "docs": "done",
+  "time": "2026-11-27 23:08",
+  "result": "생성 https://github.com/jeong-jihyun/podcast-show-notes-organizer"
+ },
+ "PRJ-0401": {
+  "id": "1474512452",
+  "hash": "7824ee56ed161e77",
+  "url": "https://github.com/jeong-jihyun/leave-balance-calculator",
+  "docs": "done",
+  "time": "2026-11-27 23:08",
+  "result": "생성 https://github.com/jeong-jihyun/leave-balance-calculator"
+ },
+ "PRJ-0402": {
+  "id": "1474584367",
+  "hash": "94d0f3fd8914476e",
+  "url": "https://github.com/jeong-jihyun/subscription-spend-review-tool",
+  "docs": "done",
+  "time": "2026-11-28 00:14",
+  "result": "생성 https://github.com/jeong-jihyun/subscription-spend-review-tool"
+ },
+ "PRJ-0403": {
+  "id": "1474584496",
+  "hash": "0254cf92e5392ffa",
+  "url": "https://github.com/jeong-jihyun/daily-spending-limit-calculator",
+  "docs": "done",
+  "time": "2026-11-28 00:14",
+  "result": "생성 https://github.com/jeong-jihyun/daily-spending-limit-calculator"
+ },
+ "PRJ-0404": {
+  "id": "1474584645",
+  "hash": "de810f5489aa7bcf",
+  "url": "https://github.com/jeong-jihyun/workout-set-rest-timer",
+  "docs": "done",
+  "time": "2026-11-28 00:14",
+  "result": "생성 https://github.com/jeong-jihyun/workout-set-rest-timer"
+ },
+ "PRJ-0405": {
+  "id": "1474584796",
+  "hash": "b39f3c56da942008",
+  "url": "https://github.com/jeong-jihyun/secondhand-fee-net-calculator",
+  "docs": "done",
+  "time": "2026-11-28 00:14",
+  "result": "생성 https://github.com/jeong-jihyun/secondhand-fee-net-calculator"
+ },
+ "PRJ-0406": {
+  "id": "1474584926",
+  "hash": "07b8778b5b5f801f",
+  "url": "https://github.com/jeong-jihyun/moving-checklist-cost-planner",
+  "docs": "done",
+  "time": "2026-11-28 00:14",
+  "result": "생성 https://github.com/jeong-jihyun/moving-checklist-cost-planner"
+ },
+ "PRJ-0407": {
+  "id": "1474585056",
+  "hash": "de973fdad892992c",
+  "url": "https://github.com/jeong-jihyun/habit-streak-tracker",
+  "docs": "done",
+  "time": "2026-11-28 00:14",
+  "result": "생성 https://github.com/jeong-jihyun/habit-streak-tracker"
+ },
+ "PRJ-0408": {
+  "id": "1474585193",
+  "hash": "3330810d91ab859a",
+  "url": "https://github.com/jeong-jihyun/houseplant-care-reminder-app",
+  "docs": "done",
+  "time": "2026-11-28 00:15",
+  "result": "생성 https://github.com/jeong-jihyun/houseplant-care-reminder-app"
+ },
+ "PRJ-0409": {
+  "id": "1474585303",
+  "hash": "1d785312009c8c37",
+  "url": "https://github.com/jeong-jihyun/parking-spot-fee-tracker-app",
+  "docs": "done",
+  "time": "2026-11-28 00:15",
+  "result": "생성 https://github.com/jeong-jihyun/parking-spot-fee-tracker-app"
+ },
+ "PRJ-0410": {
+  "id": "1474585406",
+  "hash": "bfc004e41b9045ef",
+  "url": "https://github.com/jeong-jihyun/baby-feeding-sleep-log-app",
+  "docs": "done",
+  "time": "2026-11-28 00:15",
+  "result": "생성 https://github.com/jeong-jihyun/baby-feeding-sleep-log-app"
+ },
+ "PRJ-0411": {
+  "id": "1474585536",
+  "hash": "5b976fd481f1ff35",
+  "url": "https://github.com/jeong-jihyun/car-maintenance-expense-log-app",
+  "docs": "done",
+  "time": "2026-11-28 00:15",
+  "result": "생성 https://github.com/jeong-jihyun/car-maintenance-expense-log-app"
+ },
+ "PRJ-0412": {
+  "id": "1474585644",
+  "hash": "7ec575bf657b7f8e",
+  "url": "https://github.com/jeong-jihyun/campsite-cancellation-alert-app",
+  "docs": "done",
+  "time": "2026-11-28 00:15",
+  "result": "생성 https://github.com/jeong-jihyun/campsite-cancellation-alert-app"
  },
  "PRJ-0413": {
   "id": "1468619698",
@@ -1760,5 +3196,205 @@
   "url": "https://github.com/jeong-jihyun/personal-project-portfolio",
   "time": "2026-11-27 22:00",
   "result": "기존채택 https://github.com/jeong-jihyun/personal-project-portfolio"
+ },
+ "PRJ-0414": {
+  "id": "1474585786",
+  "hash": "6519893694dd6c7c",
+  "url": "https://github.com/jeong-jihyun/course-attendance-certificate-automation",
+  "docs": "done",
+  "time": "2026-11-28 00:15",
+  "result": "생성 https://github.com/jeong-jihyun/course-attendance-certificate-automation"
+ },
+ "PRJ-0415": {
+  "id": "1474585918",
+  "hash": "e986a430d00526f8",
+  "url": "https://github.com/jeong-jihyun/review-request-automation-tool",
+  "docs": "done",
+  "time": "2026-11-28 00:15",
+  "result": "생성 https://github.com/jeong-jihyun/review-request-automation-tool"
+ },
+ "PRJ-0416": {
+  "id": "1474586087",
+  "hash": "cfa7f0d997ded4c8",
+  "url": "https://github.com/jeong-jihyun/youtube-to-blog-converter",
+  "docs": "done",
+  "time": "2026-11-28 00:15",
+  "result": "생성 https://github.com/jeong-jihyun/youtube-to-blog-converter"
+ },
+ "PRJ-0417": {
+  "id": "1474586251",
+  "hash": "4315e597bc065388",
+  "url": "https://github.com/jeong-jihyun/photographer-gallery-delivery-automation",
+  "docs": "done",
+  "time": "2026-11-28 00:15",
+  "result": "생성 https://github.com/jeong-jihyun/photographer-gallery-delivery-automation"
+ },
+ "PRJ-0418": {
+  "id": "1474586375",
+  "hash": "fc329b982252a940",
+  "url": "https://github.com/jeong-jihyun/group-buy-order-aggregator",
+  "docs": "done",
+  "time": "2026-11-28 00:16",
+  "result": "생성 https://github.com/jeong-jihyun/group-buy-order-aggregator"
+ },
+ "PRJ-0419": {
+  "id": "1474586500",
+  "hash": "fe5552362bee8ebe",
+  "url": "https://github.com/jeong-jihyun/shipping-status-notice-automation",
+  "docs": "done",
+  "time": "2026-11-28 00:16",
+  "result": "생성 https://github.com/jeong-jihyun/shipping-status-notice-automation"
+ },
+ "PRJ-0420": {
+  "id": "1474586623",
+  "hash": "46c9316a8889f17f",
+  "url": "https://github.com/jeong-jihyun/store-waiting-qr-call-service",
+  "docs": "done",
+  "time": "2026-11-28 00:16",
+  "result": "생성 https://github.com/jeong-jihyun/store-waiting-qr-call-service"
+ },
+ "PRJ-0421": {
+  "id": "1474586759",
+  "hash": "a32cbc9056690727",
+  "url": "https://github.com/jeong-jihyun/rental-booking-return-reminder",
+  "docs": "done",
+  "time": "2026-11-28 00:16",
+  "result": "생성 https://github.com/jeong-jihyun/rental-booking-return-reminder"
+ },
+ "PRJ-0422": {
+  "id": "1474586878",
+  "hash": "c33256a4385d8fa2",
+  "url": "https://github.com/jeong-jihyun/mobile-stamp-coupon-service",
+  "docs": "done",
+  "time": "2026-11-28 00:16",
+  "result": "생성 https://github.com/jeong-jihyun/mobile-stamp-coupon-service"
+ },
+ "PRJ-0423": {
+  "id": "1474587011",
+  "hash": "e44c40988190e6a1",
+  "url": "https://github.com/jeong-jihyun/field-checklist-log-generator",
+  "docs": "done",
+  "time": "2026-11-28 00:16",
+  "result": "생성 https://github.com/jeong-jihyun/field-checklist-log-generator"
+ },
+ "PRJ-0424": {
+  "id": "1474587138",
+  "hash": "52751152c319f8ac",
+  "url": "https://github.com/jeong-jihyun/school-notice-summary-calendar",
+  "docs": "done",
+  "time": "2026-11-28 00:16",
+  "result": "생성 https://github.com/jeong-jihyun/school-notice-summary-calendar"
+ },
+ "PRJ-0425": {
+  "id": "1474587255",
+  "hash": "129383550864001b",
+  "url": "https://github.com/jeong-jihyun/sns-event-draw-notifier",
+  "docs": "done",
+  "time": "2026-11-28 00:16",
+  "result": "생성 https://github.com/jeong-jihyun/sns-event-draw-notifier"
+ },
+ "PRJ-0426": {
+  "id": "1474587380",
+  "hash": "5442ebbc703aa167",
+  "url": "https://github.com/jeong-jihyun/before-after-work-report",
+  "docs": "done",
+  "time": "2026-11-28 00:16",
+  "result": "생성 https://github.com/jeong-jihyun/before-after-work-report"
+ },
+ "PRJ-0427": {
+  "id": "1474587499",
+  "hash": "34c858e90b06861b",
+  "url": "https://github.com/jeong-jihyun/product-qr-manual-generator",
+  "docs": "done",
+  "time": "2026-11-28 00:17",
+  "result": "생성 https://github.com/jeong-jihyun/product-qr-manual-generator"
+ },
+ "PRJ-0428": {
+  "id": "1474587637",
+  "hash": "10c78f8f1bd7d5fc",
+  "url": "https://github.com/jeong-jihyun/rider-income-report-tool",
+  "docs": "done",
+  "time": "2026-11-28 00:17",
+  "result": "생성 https://github.com/jeong-jihyun/rider-income-report-tool"
+ },
+ "PRJ-0429": {
+  "id": "1474587769",
+  "hash": "5bdaa7c788afbd14",
+  "url": "https://github.com/jeong-jihyun/shift-schedule-auto-planner",
+  "docs": "done",
+  "time": "2026-11-28 00:17",
+  "result": "생성 https://github.com/jeong-jihyun/shift-schedule-auto-planner"
+ },
+ "PRJ-0430": {
+  "id": "1474587884",
+  "hash": "87725bbcb1e8a353",
+  "url": "https://github.com/jeong-jihyun/design-proof-feedback-collector",
+  "docs": "done",
+  "time": "2026-11-28 00:17",
+  "result": "생성 https://github.com/jeong-jihyun/design-proof-feedback-collector"
+ },
+ "PRJ-0431": {
+  "id": "1474588003",
+  "hash": "494992722c5bad62",
+  "url": "https://github.com/jeong-jihyun/recurring-visit-schedule-dispatcher",
+  "docs": "done",
+  "time": "2026-11-28 00:17",
+  "result": "생성 https://github.com/jeong-jihyun/recurring-visit-schedule-dispatcher"
+ },
+ "PRJ-0432": {
+  "id": "1474588132",
+  "hash": "d5e2239d74fe6e77",
+  "url": "https://github.com/jeong-jihyun/safety-training-signature-log",
+  "docs": "done",
+  "time": "2026-11-28 00:17",
+  "result": "생성 https://github.com/jeong-jihyun/safety-training-signature-log"
+ },
+ "PRJ-0433": {
+  "id": "1474588248",
+  "hash": "763ae2f34e9c7c05",
+  "url": "https://github.com/jeong-jihyun/visitor-vehicle-preregistration",
+  "docs": "done",
+  "time": "2026-11-28 00:17",
+  "result": "생성 https://github.com/jeong-jihyun/visitor-vehicle-preregistration"
+ },
+ "PRJ-0434": {
+  "id": "1474588359",
+  "hash": "cff01dd282b543eb",
+  "url": "https://github.com/jeong-jihyun/event-rsvp-seating-planner",
+  "docs": "done",
+  "time": "2026-11-28 00:17",
+  "result": "생성 https://github.com/jeong-jihyun/event-rsvp-seating-planner"
+ },
+ "PRJ-0435": {
+  "id": "1474588494",
+  "hash": "6a1d25617f44681f",
+  "url": "https://github.com/jeong-jihyun/property-visit-schedule-coordinator",
+  "docs": "done",
+  "time": "2026-11-28 00:18",
+  "result": "생성 https://github.com/jeong-jihyun/property-visit-schedule-coordinator"
+ },
+ "PRJ-0436": {
+  "id": "1474588621",
+  "hash": "920a1937e91643ac",
+  "url": "https://github.com/jeong-jihyun/gift-money-ledger-app",
+  "docs": "done",
+  "time": "2026-11-28 00:18",
+  "result": "생성 https://github.com/jeong-jihyun/gift-money-ledger-app"
+ },
+ "PRJ-0437": {
+  "id": "1474588753",
+  "hash": "3aa7c9e80971b668",
+  "url": "https://github.com/jeong-jihyun/store-open-status-page",
+  "docs": "done",
+  "time": "2026-11-28 00:18",
+  "result": "생성 https://github.com/jeong-jihyun/store-open-status-page"
+ },
+ "PRJ-0438": {
+  "id": "1474588872",
+  "hash": "16f9b87549563d8d",
+  "url": "https://github.com/jeong-jihyun/family-shopping-chores-planner",
+  "docs": "done",
+  "time": "2026-11-28 00:18",
+  "result": "생성 https://github.com/jeong-jihyun/family-shopping-chores-planner"
  }
 }

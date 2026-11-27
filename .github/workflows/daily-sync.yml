@@ -1,0 +1,41 @@
+name: 시트 → 저장소 매일 동기화
+
+on:
+  schedule:
+    - cron: "17 0 * * *"   # 매일 오전 9시 17분 (한국시간)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "시험 실행 (true면 저장소를 만들거나 고치지 않고 할 일만 보여줌)"
+        type: choice
+        options: ["true", "false"]
+        default: "true"
+
+concurrency:
+  group: sheet-repo-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 동기화 실행
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+          SHEET_WEBAPP_URL: ${{ secrets.SHEET_WEBAPP_URL }}
+          SHEET_TOKEN: ${{ secrets.SHEET_TOKEN }}
+          GH_OWNER: jeong-jihyun
+          REPO_PRIVATE: "false"
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+          PYTHONUNBUFFERED: "1"
+        run: python scripts/sync.py
+      - name: 예약 실행 유지 (60일 비활성 자동 중지 방지)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/daily-sync.yml/enable" || true

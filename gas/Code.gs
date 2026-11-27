@@ -1,0 +1,63 @@
+/**
+ * 시트 ↔ GitHub Actions 연결용 웹앱 (무료)
+ * - GET  : 시트 전체 행을 JSON으로 돌려줌
+ * - POST : 배치가 보낸 결과(저장소 ID, 해시, 동기화 시각 등)를 시트에 적음
+ *
+ * 설정: 프로젝트 설정 > 스크립트 속성에 SYNC_TOKEN 추가 (GitHub Secret과 같은 값)
+ */
+const SHEET_ID = '1Y8cRcvVHOuH5UUxpsonQGS4oXwR7UDyuxW7yO3SBJn8';
+const SHEET_NAME = '시트1';
+
+// 배치가 사용하는 추가 열 (O~R). 없으면 자동으로 제목을 만든다.
+const EXTRA_HEADERS = { 15: 'GitHub 저장소 ID', 16: '동기화 해시', 17: '마지막 동기화', 18: '동기화 결과' };
+
+function checkToken_(token) {
+  const saved = PropertiesService.getScriptProperties().getProperty('SYNC_TOKEN');
+  if (!saved || token !== saved) throw new Error('토큰이 맞지 않습니다');
+}
+
+function json_(obj) {
+  return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
+}
+
+function sheet_() {
+  const sh = SpreadsheetApp.openById(SHEET_ID).getSheetByName(SHEET_NAME);
+  Object.keys(EXTRA_HEADERS).forEach(function (c) {
+    const cell = sh.getRange(1, Number(c));
+    if (!cell.getValue()) cell.setValue(EXTRA_HEADERS[c]);
+  });
+  return sh;
+}
+
+function doGet(e) {
+  try {
+    checkToken_(e.parameter.token);
+    const sh = sheet_();
+    const lastRow = sh.getLastRow();
+    const values = sh.getRange(1, 1, lastRow, 18).getDisplayValues();
+    const rows = [];
+    for (let i = 1; i < values.length; i++) rows.push({ row: i + 1, values: values[i] });
+    return json_({ ok: true, header: values[0], rows: rows });
+  } catch (err) {
+    return json_({ ok: false, error: String(err) });
+  }
+}
+
+function doPost(e) {
+  const lock = LockService.getScriptLock();
+  lock.waitLock(30000);
+  try {
+    const body = JSON.parse(e.postData.contents);
+    checkToken_(body.token);
+    const sh = sheet_();
+    (body.updates || []).forEach(function (u) {
+      // u = { row: 5, col: 15, value: '123' }  (col은 1부터: A=1)
+      if (u.row >= 2 && u.col >= 1 && u.col <= 18) sh.getRange(u.row, u.col).setValue(u.value);
+    });
+    return json_({ ok: true, written: (body.updates || []).length });
+  } catch (err) {
+    return json_({ ok: false, error: String(err) });
+  } finally {
+    lock.releaseLock();
+  }
+}

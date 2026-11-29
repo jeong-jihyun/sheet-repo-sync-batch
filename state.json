@@ -3043,7 +3043,7 @@
   "result": "생성 https://github.com/jeong-jihyun/event-runsheet-generator"
  },
  "PRJ-0394": {
-  "time": "2026-11-29 09:42",
+  "time": "2026-11-29 23:38",
   "result": "저장소 이름 중복(행 262과 같음) - 이름을 바꿔 주세요"
  },
  "PRJ-0395": {
@@ -3396,5 +3396,45 @@
   "docs": "done",
   "time": "2026-11-28 00:18",
   "result": "생성 https://github.com/jeong-jihyun/family-shopping-chores-planner"
+ },
+ "PRJ-0439": {
+  "id": "1476718618",
+  "hash": "6bf5d9538be13f67",
+  "url": "https://github.com/jeong-jihyun/stay-checkin-guide-automation",
+  "docs": "done",
+  "time": "2026-11-29 23:38",
+  "result": "생성 https://github.com/jeong-jihyun/stay-checkin-guide-automation"
+ },
+ "PRJ-0440": {
+  "id": "1476718724",
+  "hash": "2eda90bf0e26c8c2",
+  "url": "https://github.com/jeong-jihyun/private-lesson-billing-scheduler",
+  "docs": "done",
+  "time": "2026-11-29 23:38",
+  "result": "생성 https://github.com/jeong-jihyun/private-lesson-billing-scheduler"
+ },
+ "PRJ-0441": {
+  "id": "1476718821",
+  "hash": "f3ee33f21343c68e",
+  "url": "https://github.com/jeong-jihyun/menu-cost-margin-calculator",
+  "docs": "done",
+  "time": "2026-11-29 23:38",
+  "result": "생성 https://github.com/jeong-jihyun/menu-cost-margin-calculator"
+ },
+ "PRJ-0442": {
+  "id": "1476718916",
+  "hash": "501d3a97772ec4b0",
+  "url": "https://github.com/jeong-jihyun/gifticon-expiry-reminder-app",
+  "docs": "done",
+  "time": "2026-11-29 23:38",
+  "result": "생성 https://github.com/jeong-jihyun/gifticon-expiry-reminder-app"
+ },
+ "PRJ-0443": {
+  "id": "1476719047",
+  "hash": "78c7b199bc2a410f",
+  "url": "https://github.com/jeong-jihyun/daily-worker-attendance-payroll",
+  "docs": "done",
+  "time": "2026-11-29 23:38",
+  "result": "생성 https://github.com/jeong-jihyun/daily-worker-attendance-payroll"
  }
 }

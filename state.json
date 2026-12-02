@@ -3440,5 +3440,45 @@
   "docs": "done",
   "time": "2026-11-29 23:38",
   "result": "생성 https://github.com/jeong-jihyun/daily-worker-attendance-payroll"
+ },
+ "PRJ-0444": {
+  "id": "1480055978",
+  "hash": "e68a72c6d44a9d83",
+  "url": "https://github.com/jeong-jihyun/laundry-repair-status-notifier",
+  "docs": "done",
+  "time": "2026-12-02 09:51",
+  "result": "생성 https://github.com/jeong-jihyun/laundry-repair-status-notifier"
+ },
+ "PRJ-0445": {
+  "id": "1480056072",
+  "hash": "f8d6a05d38137bc0",
+  "url": "https://github.com/jeong-jihyun/used-device-buyback-quote",
+  "docs": "done",
+  "time": "2026-12-02 09:51",
+  "result": "생성 https://github.com/jeong-jihyun/used-device-buyback-quote"
+ },
+ "PRJ-0446": {
+  "id": "1480056170",
+  "hash": "43d4b9fae6b7cd59",
+  "url": "https://github.com/jeong-jihyun/club-match-team-balancer",
+  "docs": "done",
+  "time": "2026-12-02 09:51",
+  "result": "생성 https://github.com/jeong-jihyun/club-match-team-balancer"
+ },
+ "PRJ-0447": {
+  "id": "1480056242",
+  "hash": "f1beba0bbe9e2eeb",
+  "url": "https://github.com/jeong-jihyun/resident-complaint-qr-tracker",
+  "docs": "done",
+  "time": "2026-12-02 09:51",
+  "result": "생성 https://github.com/jeong-jihyun/resident-complaint-qr-tracker"
+ },
+ "PRJ-0448": {
+  "id": "1480056334",
+  "hash": "b6c5d18b58cf7be9",
+  "url": "https://github.com/jeong-jihyun/academy-shuttle-arrival-notifier",
+  "docs": "done",
+  "time": "2026-12-02 09:51",
+  "result": "생성 https://github.com/jeong-jihyun/academy-shuttle-arrival-notifier"
  }
 }

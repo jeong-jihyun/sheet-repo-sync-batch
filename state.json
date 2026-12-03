@@ -3480,5 +3480,47 @@
   "docs": "done",
   "time": "2026-12-02 09:51",
   "result": "생성 https://github.com/jeong-jihyun/academy-shuttle-arrival-notifier"
+ },
+ "PRJ-0449": {
+  "id": "1480642158",
+  "hash": "981273ef95f20512",
+  "url": "https://github.com/jeong-jihyun/year-end-tax-checklist-calculator",
+  "time": "2026-12-03 09:53",
+  "result": "기존채택 https://github.com/jeong-jihyun/year-end-tax-checklist-calculator"
+ },
+ "PRJ-0450": {
+  "id": "1480645926",
+  "hash": "0bf2d99785f6cc33",
+  "url": "https://github.com/jeong-jihyun/legal-inspection-schedule-reminder",
+  "time": "2026-12-03 09:53",
+  "result": "기존채택 https://github.com/jeong-jihyun/legal-inspection-schedule-reminder"
+ },
+ "PRJ-0451": {
+  "id": "1480647537",
+  "hash": "1c91e8d3460389d7",
+  "url": "https://github.com/jeong-jihyun/interview-schedule-coordinator",
+  "time": "2026-12-03 09:53",
+  "result": "기존채택 https://github.com/jeong-jihyun/interview-schedule-coordinator"
+ },
+ "PRJ-0452": {
+  "id": "1480650002",
+  "hash": "f2ad4221d39440b2",
+  "url": "https://github.com/jeong-jihyun/salon-client-history-chart",
+  "time": "2026-12-03 09:53",
+  "result": "기존채택 https://github.com/jeong-jihyun/salon-client-history-chart"
+ },
+ "PRJ-0453": {
+  "id": "1480651255",
+  "hash": "c80258dca20b8185",
+  "url": "https://github.com/jeong-jihyun/daily-closing-report-sender",
+  "time": "2026-12-03 09:53",
+  "result": "기존채택 https://github.com/jeong-jihyun/daily-closing-report-sender"
+ },
+ "PRJ-0454": {
+  "id": "1480653176",
+  "hash": "3202be780759c0a1",
+  "url": "https://github.com/jeong-jihyun/freelance-developer-business-manager",
+  "time": "2026-12-03 09:53",
+  "result": "기존채택 https://github.com/jeong-jihyun/freelance-developer-business-manager"
  }
 }

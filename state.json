@@ -3522,5 +3522,50 @@
   "url": "https://github.com/jeong-jihyun/freelance-developer-business-manager",
   "time": "2026-12-03 09:53",
   "result": "기존채택 https://github.com/jeong-jihyun/freelance-developer-business-manager"
+ },
+ "PRJ-0468": {
+  "id": "1501618380",
+  "hash": "7c3ea07c30567fe3",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/list-reconcile-tool",
+  "docs": "done",
+  "time": "2026-12-18 15:02",
+  "result": "생성 https://github.com/jeong-jihyun/list-reconcile-tool"
+ },
+ "PRJ-0469": {
+  "id": "1501618482",
+  "hash": "8143460ed010dfe4",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/si-effort-wbs-estimator",
+  "docs": "done",
+  "time": "2026-12-18 15:02",
+  "result": "생성 https://github.com/jeong-jihyun/si-effort-wbs-estimator"
+ },
+ "PRJ-0470": {
+  "id": "1501618589",
+  "hash": "1b391f4f28039ff0",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/stock-average-price-calculator",
+  "docs": "done",
+  "time": "2026-12-18 15:02",
+  "result": "생성 https://github.com/jeong-jihyun/stock-average-price-calculator"
+ },
+ "PRJ-0471": {
+  "id": "1501618661",
+  "hash": "489619dc9fba6168",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/cron-regex-explainer",
+  "docs": "done",
+  "time": "2026-12-18 15:02",
+  "result": "생성 https://github.com/jeong-jihyun/cron-regex-explainer"
+ },
+ "PRJ-0472": {
+  "id": "1501618744",
+  "hash": "9568d1f5f43c1eb1",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/weekly-report-organizer",
+  "docs": "done",
+  "time": "2026-12-18 15:02",
+  "result": "생성 https://github.com/jeong-jihyun/weekly-report-organizer"
  }
 }

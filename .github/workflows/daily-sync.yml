@@ -30,6 +30,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: 실행 대상 읽기 (run-now 파일에 ONLY_PRJ= 줄이 있으면 그 행만)
+        if: github.event_name == 'push'
+        run: |
+          line=$(grep -m1 '^ONLY_PRJ=' .github/run-now || true)
+          if [ -n "$line" ]; then echo "$line" >> "$GITHUB_ENV"; echo "$line"; fi
       - name: 동기화 실행
         env:
           GH_PAT: ${{ secrets.GH_PAT }}

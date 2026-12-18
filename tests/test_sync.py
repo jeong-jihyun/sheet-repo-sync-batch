@@ -9,7 +9,7 @@ import sync  # noqa: E402
 
 
 def row(n, prj, item, name, desc="설명", rid="", h="", owner="https://github.com/jeong-jihyun"):
-    v = [str(n), prj, item, "분류", owner, name, "", "", "", "플랫폼", "하", "무료", "패시브", desc,
+    v = [str(n), prj, item, "분류", owner, name, "", "", "", "", "", "플랫폼", "하", "무료", "패시브", desc,
          rid, h, "", ""]
     return {"row": n + 1, "values": v}
 
@@ -253,7 +253,7 @@ class StateStoreTest(unittest.TestCase):
             rows = sync.read_csv_rows("http://x")
         self.assertEqual([r["row"] for r in rows], [2, 3])
         self.assertEqual(rows[0]["values"][2], "두 줄\n설명")
-        self.assertEqual(len(rows[1]["values"]), 18)
+        self.assertEqual(len(rows[1]["values"]), sync.N_COLS)
 
     def test_csv_login_page_is_reported(self):
         fake = mock.MagicMock()
@@ -261,6 +261,33 @@ class StateStoreTest(unittest.TestCase):
         with mock.patch("sync.urllib.request.urlopen", return_value=fake):
             with self.assertRaises(SystemExit):
                 sync.read_csv_rows("http://x")
+
+
+class LayoutTest(unittest.TestCase):
+    def setUp(self):
+        import tempfile
+        self.path = os.path.join(tempfile.mkdtemp(), "state.json")
+
+    def test_old_layout_hash_rebases_without_touching_repo(self):
+        import json
+        json.dump({"PRJ-0001": {"id": "55", "hash": "oldlayouthash"}}, open(self.path, "w"))
+        gh = FakeGitHub([{"id": 55, "name": "old-name", "description": "직접 쓴 설명", "owner": {"login": "jeong-jihyun"},
+                          "html_url": "https://github.com/jeong-jihyun/old-name"}])
+        stats, _, _ = sync.run(gh, sync.StateStore(self.path, lambda: [row(1, "PRJ-0001", "굿노트", "new-name")]),
+                               "jeong-jihyun", False, False)
+        self.assertEqual(gh.repos[55]["name"], "old-name")
+        self.assertEqual(gh.repos[55]["description"], "직접 쓴 설명")
+        self.assertEqual(stats["변경없음"], 1)
+        saved = json.load(open(self.path))["PRJ-0001"]
+        self.assertEqual(saved["layout"], sync.LAYOUT)
+        self.assertNotEqual(saved["hash"], "oldlayouthash")
+
+    def test_only_processes_listed_projects(self):
+        gh = FakeGitHub([])
+        rows = [row(1, "PRJ-0468", "a", "list-reconcile-tool"), row(2, "PRJ-0001", "b", "other")]
+        stats, _, _ = sync.run(gh, sync.StateStore(self.path, lambda: rows), "jeong-jihyun", False, False,
+                               only={"PRJ-0468"})
+        self.assertEqual(gh.created, ["list-reconcile-tool"])
 
 
 class RetryTest(unittest.TestCase):

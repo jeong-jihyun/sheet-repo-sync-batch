@@ -27,11 +27,16 @@ from datetime import datetime, timedelta, timezone
 
 KST = timezone(timedelta(hours=9))
 
-# 시트 열 번호 (0부터)
-C_PRJ, C_ITEM, C_CAT, C_OWNER, C_NAME, C_CREATED, C_URL = 1, 2, 3, 4, 5, 6, 8
-C_PLATFORM, C_LEVEL, C_COST, C_REVENUE, C_DESC = 9, 10, 11, 12, 13
-C_ID, C_HASH, C_TIME, C_RESULT = 14, 15, 16, 17
-C_DOCS = 18  # state.json 전용: docs 폴더 상태 (needed/done)
+# 시트 열 번호 (0부터) - 2026-12 시트 구성
+# A 번호 | B 프로젝트 ID | C 아이템 | D 분류 | E 깃 위치 | F 저장소 이름 | G 생성여부 | H 설계서 존재 여부
+# I 설계 ai | J 깃 주소 | K Vercel URL | L 플랫폼 | M 난이도 | N 초기비용 | O 수익 방식 | P 설명
+C_PRJ, C_ITEM, C_CAT, C_OWNER, C_NAME, C_CREATED, C_URL = 1, 2, 3, 4, 5, 6, 9
+C_PLATFORM, C_LEVEL, C_COST, C_REVENUE, C_DESC = 11, 12, 13, 14, 15
+C_ID, C_HASH, C_TIME, C_RESULT = 16, 17, 18, 19   # Q~T (시트 웹앱이 있을 때만 시트에 기록)
+C_DOCS = 20  # state.json 전용: docs 폴더 상태 (needed/done)
+N_COLS = C_DOCS + 1
+LAYOUT = 2   # 시트 열 구성이 바뀌면 올린다. 옛 구성으로 만든 해시는 비교에 쓰지 않는다.
+REBASE = "__rebase__"  # 옛 구성 해시: 저장소는 건드리지 않고 기준 해시만 새로 잡는다
 HASH_COLS = [C_ITEM, C_CAT, C_NAME, C_PLATFORM, C_LEVEL, C_COST, C_REVENUE, C_DESC]
 
 GITHUB_API = os.environ.get("GITHUB_API", "https://api.github.com")
@@ -136,7 +141,7 @@ def read_csv_rows(csv_url: str) -> list[dict]:
     if text.lstrip().startswith("<"):
         raise SystemExit("시트를 CSV로 읽지 못했습니다. 시트 공유가 '링크가 있는 모든 사용자 보기'인지 확인하세요.")
     rows = list(csv.reader(io.StringIO(text)))
-    return [{"row": i + 2, "values": (r + [""] * 18)[:18]} for i, r in enumerate(rows[1:])]
+    return [{"row": i + 2, "values": (r + [""] * N_COLS)[:N_COLS]} for i, r in enumerate(rows[1:])]
 
 
 class StateStore:
@@ -173,7 +178,7 @@ class StateStore:
                 docs = "needed"  # 배치가 만든 저장소인데 아직 docs 폴더가 없는 경우
             v[C_DOCS] = docs
             if not cell(v, C_HASH) and saved.get("hash"):
-                v[C_HASH] = saved["hash"]
+                v[C_HASH] = saved["hash"] if saved.get("layout") == LAYOUT else REBASE
         return rows
 
     def write(self, updates: list[dict]):
@@ -182,6 +187,8 @@ class StateStore:
             field = self.COLS.get(u["col"])
             if key and field:
                 self.data.setdefault(key, {})[field] = u["value"]
+                if field == "hash":
+                    self.data[key]["layout"] = LAYOUT
         if self.sheet:
             self.sheet.write(updates)
         with open(self.path, "w", encoding="utf-8") as f:
@@ -216,8 +223,9 @@ def owner_of(values: list, default: str) -> str:
 
 # ---------------------------------------------------------------- 본체
 def run(gh: GitHub, sheet: Sheet, default_owner: str, private: bool, dry_run: bool,
-        flush_every: int = 20, now=None, pause_sec: int = 0, max_pauses: int = 0):
-    """pause_sec/max_pauses: 생성 한도에 걸리면 pause_sec초 쉬고 이어서 만들기를 최대 max_pauses번."""
+        flush_every: int = 20, now=None, pause_sec: int = 0, max_pauses: int = 0, only=None):
+    """pause_sec/max_pauses: 생성 한도에 걸리면 pause_sec초 쉬고 이어서 만들기를 최대 max_pauses번.
+    only: 프로젝트 ID 집합. 주면 그 행만 처리한다(나머지는 읽기만)."""
     pauses = 0
     now = now or (lambda: datetime.now(KST).strftime("%Y-%m-%d %H:%M"))
     status, me = gh.me()
@@ -278,6 +286,8 @@ def run(gh: GitHub, sheet: Sheet, default_owner: str, private: bool, dry_run: bo
         name = cell(v, C_NAME)
         if not name or not cell(v, C_PRJ):
             continue
+        if only and cell(v, C_PRJ) not in only:
+            continue
         owner = owner_of(v, default_owner)
         if owner.lower() != login.lower():
             finish(row, f"소유자 {owner}가 토큰 계정 {login}과 달라 건너뜀", "건너뜀")
@@ -324,6 +334,12 @@ def run(gh: GitHub, sheet: Sheet, default_owner: str, private: bool, dry_run: bo
                     st, repo = gh.by_id(rid)
                     if st == 200:
                         add_docs(row, repo["owner"]["login"], repo["name"], v)
+                if cell(v, C_HASH) == REBASE:
+                    # 시트 열 구성이 바뀌기 전 해시 - 저장소 이름·설명은 그대로 두고 기준만 새로 잡는다
+                    if not dry_run:
+                        put(row, C_HASH, h)
+                    stats["변경없음"] += 1
+                    continue
                 if h == cell(v, C_HASH):
                     stats["변경없음"] += 1
                     continue
@@ -400,16 +416,27 @@ def main():
         reader = lambda: read_csv_rows(csv_url)  # noqa: E731
         print("시트 읽기: CSV(로그인 없음) / 기록: state.json")
     store = StateStore(os.environ.get("STATE_FILE", "state.json"), reader, webapp)
+    only = {x.strip() for x in os.environ.get("ONLY_PRJ", "").split(",") if x.strip()} or None
+    if only:
+        print(f"이번 실행은 {', '.join(sorted(only))} 행만 처리합니다")
 
     stats, report, stopped = run(
         GitHub(os.environ["GH_PAT"]), store,
         os.environ.get("GH_OWNER", "jeong-jihyun"), private, dry,
         pause_sec=int(os.environ.get("LIMIT_PAUSE_MIN", "60")) * 60,
-        max_pauses=int(os.environ.get("LIMIT_MAX_PAUSES", "4")))
+        max_pauses=int(os.environ.get("LIMIT_MAX_PAUSES", "4")), only=only)
     write_summary(stats, report, stopped, dry)
+    for r, k, m in report:
+        if k == "오류":
+            print(f"::error::행 {r}: {m}")  # 실패 이유를 Actions 화면(주석)에 남김
     if stats["오류"] and not stopped:
         sys.exit(1)  # 실패한 행이 있으면 Actions에서 빨간불로 알림
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except SystemExit as e:
+        if e.code not in (None, 0, 1):
+            print(f"::error::{e.code}")  # 토큰·시트 읽기 실패 이유를 Actions 화면(주석)에 남김
+        raise

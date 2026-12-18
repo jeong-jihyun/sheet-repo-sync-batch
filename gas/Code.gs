@@ -8,8 +8,8 @@
 const SHEET_ID = '1Y8cRcvVHOuH5UUxpsonQGS4oXwR7UDyuxW7yO3SBJn8';
 const SHEET_NAME = '시트1';
 
-// 배치가 사용하는 추가 열 (O~R). 없으면 자동으로 제목을 만든다.
-const EXTRA_HEADERS = { 15: 'GitHub 저장소 ID', 16: '동기화 해시', 17: '마지막 동기화', 18: '동기화 결과' };
+// 배치가 사용하는 추가 열 (Q~T). 없으면 자동으로 제목을 만든다. (2026-12 시트 구성: A~P가 기존 열)
+const EXTRA_HEADERS = { 17: 'GitHub 저장소 ID', 18: '동기화 해시', 19: '마지막 동기화', 20: '동기화 결과' };
 
 /** 처음 한 번 실행: 비밀 토큰을 자동으로 만들어 저장하고 실행 로그에 보여 준다. */
 function setupToken() {
@@ -46,7 +46,7 @@ function doGet(e) {
     checkToken_(e.parameter.token);
     const sh = sheet_();
     const lastRow = sh.getLastRow();
-    const values = sh.getRange(1, 1, lastRow, 18).getDisplayValues();
+    const values = sh.getRange(1, 1, lastRow, 20).getDisplayValues();
     const rows = [];
     for (let i = 1; i < values.length; i++) rows.push({ row: i + 1, values: values[i] });
     return json_({ ok: true, header: values[0], rows: rows });
@@ -64,7 +64,7 @@ function doPost(e) {
     const sh = sheet_();
     (body.updates || []).forEach(function (u) {
       // u = { row: 5, col: 15, value: '123' }  (col은 1부터: A=1)
-      if (u.row >= 2 && u.col >= 1 && u.col <= 18) sh.getRange(u.row, u.col).setValue(u.value);
+      if (u.row >= 2 && u.col >= 1 && u.col <= 20) sh.getRange(u.row, u.col).setValue(u.value);
     });
     return json_({ ok: true, written: (body.updates || []).length });
   } catch (err) {

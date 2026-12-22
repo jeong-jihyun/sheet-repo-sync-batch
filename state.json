@@ -4132,5 +4132,37 @@
   "docs": "done",
   "time": "2026-12-18 15:02",
   "result": "생성 https://github.com/jeong-jihyun/weekly-report-organizer"
+ },
+ "PRJ-0473": {
+  "id": "1433654956",
+  "hash": "42255987d659cb2d",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/stock-compass-ai",
+  "time": "2026-12-22 09:35",
+  "result": "기존채택 https://github.com/jeong-jihyun/stock-compass-ai"
+ },
+ "PRJ-0474": {
+  "id": "1422773096",
+  "hash": "cccf0fb6ea17a61c",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/korea-bus-stop-map",
+  "time": "2026-12-22 09:35",
+  "result": "기존채택 https://github.com/jeong-jihyun/korea-bus-stop-map"
+ },
+ "PRJ-0475": {
+  "id": "1461969697",
+  "hash": "ceb13837af800354",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/disclosure-analyzer",
+  "time": "2026-12-22 09:35",
+  "result": "기존채택 https://github.com/jeong-jihyun/disclosure-analyzer"
+ },
+ "PRJ-0476": {
+  "id": "1439532136",
+  "hash": "f963a85f4986f9a6",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/cloud-chrome-assist",
+  "time": "2026-12-22 09:35",
+  "result": "기존채택 https://github.com/jeong-jihyun/cloud-chrome-assist"
  }
 }

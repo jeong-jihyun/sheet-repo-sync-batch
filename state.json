@@ -1986,10 +1986,10 @@
  },
  "PRJ-0232": {
   "id": "1474431340",
-  "hash": "fb87852a29455bb5",
-  "url": "https://github.com/jeong-jihyun/vibe-coding-app-boilerplate",
-  "time": "2026-11-27 21:52",
-  "result": "생성 https://github.com/jeong-jihyun/vibe-coding-app-boilerplate",
+  "hash": "431f426b9617c07b",
+  "url": "https://github.com/jeong-jihyun/eat-first-expiry-tracker",
+  "time": "2026-12-23 07:47",
+  "result": "변경 반영: 이름 vibe-coding-app-boilerplate→eat-first-expiry-tracker, 설명",
   "docs": "done",
   "layout": 2
  },

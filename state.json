@@ -4143,11 +4143,11 @@
  },
  "PRJ-0474": {
   "id": "1422773096",
-  "hash": "cccf0fb6ea17a61c",
+  "hash": "ef9cf1a4470ffb51",
   "layout": 2,
   "url": "https://github.com/jeong-jihyun/korea-bus-stop-map",
-  "time": "2026-12-22 09:35",
-  "result": "기존채택 https://github.com/jeong-jihyun/korea-bus-stop-map"
+  "time": "2026-12-24 09:35",
+  "result": "변경 반영: 설명"
  },
  "PRJ-0475": {
   "id": "1461969697",
@@ -4164,5 +4164,13 @@
   "url": "https://github.com/jeong-jihyun/cloud-chrome-assist",
   "time": "2026-12-22 09:35",
   "result": "기존채택 https://github.com/jeong-jihyun/cloud-chrome-assist"
+ },
+ "PRJ-0477": {
+  "id": "1438318703",
+  "hash": "a0b396185982a5b5",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/claim-mate",
+  "time": "2026-12-24 09:35",
+  "result": "기존채택 https://github.com/jeong-jihyun/claim-mate"
  }
 }

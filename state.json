@@ -3300,11 +3300,11 @@
  },
  "PRJ-0378": {
   "id": "1474509724",
-  "hash": "4fce1582763e315f",
+  "hash": "863b01bda7ac2181",
   "url": "https://github.com/jeong-jihyun/grafana-marketplace-paid-plugin",
   "docs": "done",
-  "time": "2026-11-27 23:05",
-  "result": "생성 https://github.com/jeong-jihyun/grafana-marketplace-paid-plugin",
+  "time": "2026-12-25 16:47",
+  "result": "변경 반영: 설명",
   "layout": 2
  },
  "PRJ-0379": {

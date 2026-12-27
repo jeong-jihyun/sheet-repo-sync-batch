@@ -4172,5 +4172,45 @@
   "url": "https://github.com/jeong-jihyun/claim-mate",
   "time": "2026-12-24 09:35",
   "result": "기존채택 https://github.com/jeong-jihyun/claim-mate"
+ },
+ "PRJ-0478": {
+  "id": "1512042923",
+  "hash": "7bc2f7325662abad",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/dday-anniversary-counter",
+  "time": "2026-12-27 09:37",
+  "result": "기존채택 https://github.com/jeong-jihyun/dday-anniversary-counter"
+ },
+ "PRJ-0479": {
+  "id": "1512043665",
+  "hash": "abc3de5e99cc5a03",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/boardgame-score-tracker",
+  "time": "2026-12-27 09:37",
+  "result": "기존채택 https://github.com/jeong-jihyun/boardgame-score-tracker"
+ },
+ "PRJ-0480": {
+  "id": "1512043966",
+  "hash": "4162f8314b7c52f2",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/focus-grove-timer",
+  "time": "2026-12-27 09:37",
+  "result": "기존채택 https://github.com/jeong-jihyun/focus-grove-timer"
+ },
+ "PRJ-0481": {
+  "id": "1512044245",
+  "hash": "ba0c6cf0ee13d3a5",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/trip-expense-splitter",
+  "time": "2026-12-27 09:37",
+  "result": "기존채택 https://github.com/jeong-jihyun/trip-expense-splitter"
+ },
+ "PRJ-0482": {
+  "id": "1512044553",
+  "hash": "741fb337e9737aea",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/tasting-note-journal",
+  "time": "2026-12-27 09:37",
+  "result": "기존채택 https://github.com/jeong-jihyun/tasting-note-journal"
  }
 }

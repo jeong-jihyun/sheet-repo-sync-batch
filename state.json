@@ -4292,5 +4292,95 @@
   "url": "https://github.com/jeong-jihyun/kids-allowance-book",
   "time": "2026-12-29 09:42",
   "result": "기존채택 https://github.com/jeong-jihyun/kids-allowance-book"
+ },
+ "PRJ-0493": {
+  "id": "1518815466",
+  "hash": "e00cf14cff9cf810",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/korean-word-daily-puzzle",
+  "docs": "done",
+  "time": "2026-12-31 09:34",
+  "result": "생성 https://github.com/jeong-jihyun/korean-word-daily-puzzle"
+ },
+ "PRJ-0494": {
+  "id": "1518815543",
+  "hash": "001dbf77a4d4e205",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/daily-sudoku-puzzle",
+  "docs": "done",
+  "time": "2026-12-31 09:35",
+  "result": "생성 https://github.com/jeong-jihyun/daily-sudoku-puzzle"
+ },
+ "PRJ-0495": {
+  "id": "1518815615",
+  "hash": "f20dd53e88fec03f",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/korean-typing-practice",
+  "docs": "done",
+  "time": "2026-12-31 09:35",
+  "result": "생성 https://github.com/jeong-jihyun/korean-typing-practice"
+ },
+ "PRJ-0496": {
+  "id": "1518815691",
+  "hash": "feec9b45e98668e7",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/decision-roulette-wheel",
+  "docs": "done",
+  "time": "2026-12-31 09:35",
+  "result": "생성 https://github.com/jeong-jihyun/decision-roulette-wheel"
+ },
+ "PRJ-0497": {
+  "id": "1518815769",
+  "hash": "2988c5c56db8e584",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/rolling-paper-board",
+  "docs": "done",
+  "time": "2026-12-31 09:35",
+  "result": "생성 https://github.com/jeong-jihyun/rolling-paper-board"
+ },
+ "PRJ-0498": {
+  "id": "1518815842",
+  "hash": "8c7f58a08e6876b7",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/future-letter-timecapsule",
+  "docs": "done",
+  "time": "2026-12-31 09:35",
+  "result": "생성 https://github.com/jeong-jihyun/future-letter-timecapsule"
+ },
+ "PRJ-0499": {
+  "id": "1518815921",
+  "hash": "e9fde4c4899ef0f3",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/karaoke-song-notebook",
+  "docs": "done",
+  "time": "2026-12-31 09:35",
+  "result": "생성 https://github.com/jeong-jihyun/karaoke-song-notebook"
+ },
+ "PRJ-0500": {
+  "id": "1518816000",
+  "hash": "f0d7f7974fb610c1",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/golf-scorecard-stats",
+  "docs": "done",
+  "time": "2026-12-31 09:35",
+  "result": "생성 https://github.com/jeong-jihyun/golf-scorecard-stats"
+ },
+ "PRJ-0501": {
+  "id": "1518816089",
+  "hash": "fa77686ed34a1df4",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/color-palette-generator",
+  "docs": "done",
+  "time": "2026-12-31 09:35",
+  "result": "생성 https://github.com/jeong-jihyun/color-palette-generator"
+ },
+ "PRJ-0502": {
+  "id": "1518816185",
+  "hash": "722a2b7d637196d5",
+  "layout": 2,
+  "url": "https://github.com/jeong-jihyun/campus-timetable-gpa",
+  "docs": "done",
+  "time": "2026-12-31 09:35",
+  "result": "생성 https://github.com/jeong-jihyun/campus-timetable-gpa"
  }
 }
